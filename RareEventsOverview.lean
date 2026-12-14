@@ -1,3 +1,4 @@
 module
 
-public import RareEventsOverview.Grid
+public import RareEventsOverview.Bands
+public import RareEventsOverview.Contraction

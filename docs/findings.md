@@ -28,3 +28,13 @@ $$
 ## Distinct occupied sites and arrivals
 
 Section 2.3 uses the expression “active target germs”. The quantity $2a-b$ counts expected arrivals. An occupied site can have several arrivals. Its occupancy probability is $1-e^{-q}$, so the expected number of occupied sites is $k(1-e^{-q})$. The distinction also matters for the word “simple” on a fixed grid. Independent Poisson counts on atomic support can have multiplicities. Use “independent Poisson counts” when describing that comparison.
+
+[Arrivals.lean](../RareEventsOverview/Arrivals.lean) proves both mean formulas and the strict inequality on the full parameter range.
+
+## Changing the second band
+
+The two count vectors agree pointwise after their bands are relabelled. [Bands.lean](../RareEventsOverview/Bands.lean) strengthens the qualitative distinction in Section 2.4 to an equality. For any law of the category array, the spatial distance equals the probability of at least one second-family hit. The middle-band void event attains it, and restricting the array law to that event gives a common submeasure. The distance is $1-(1-a/k)^k$ for the source and $1-e^{-a}$ for the target.
+
+## The wrong distribution of the total
+
+The distance to every fixed reference law on natural counts converges to the corresponding distance from the Hermite law. This follows by the reverse triangle inequality. [Voids.lean](../RareEventsOverview/Voids.lean) gives this stronger conclusion and the original lower bound from the event of no points. No moment convergence is inferred from total variation. [SourceMoments.lean](../RareEventsOverview/SourceMoments.lean) and [PoissonMoments.lean](../RareEventsOverview/PoissonMoments.lean) compute the moments by separate integrability and variance arguments.
