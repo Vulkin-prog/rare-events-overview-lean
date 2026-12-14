@@ -1,5 +1,6 @@
 module
 
+public import RareEventsOverview.Model
 public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 public import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.Tactic.Linarith
@@ -20,9 +21,6 @@ noncomputable section
 @[expose] public section
 
 variable {α β E : Type} [MeasurableSpace α] [MeasurableSpace β] [MeasurableSpace E]
-
-/-- Total variation distance in the probability convention. -/
-def variation (μ ν : Measure α) : ℝ := tvDist μ ν / 2
 
 theorem variation_triangle (μ ν ξ : Measure α) [IsFiniteMeasure ν] :
     variation μ ξ ≤ variation μ ν + variation ν ξ := by

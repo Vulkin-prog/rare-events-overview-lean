@@ -15,44 +15,10 @@ open MeasureTheory Set
 noncomputable section
 @[expose] public section
 
-/-- The probability space of the k independent uniform inputs. -/
-def uniformArray (k : ℕ) := Measure.pi (fun _ : Fin k => (volume : Measure UnitAddCircle))
-
 /-- The common shift, retained along with all shifted coordinates. -/
 def shift (k : ℕ) (u : UnitAddCircle × (Fin k → UnitAddCircle)) :
     UnitAddCircle × (Fin k → UnitAddCircle) :=
   (u.1,fun i => u.2 i + u.1)
-
-/-- The array of actual category counts in the presence of the shared shift. -/
-def observed (a c : ℝ) (k : ℕ) (u : UnitAddCircle × (Fin k → UnitAddCircle)) :
-    Fin k → ℕ × ℕ × ℕ :=
-  fun i => category (a/(2*k)) (c/k) (u.2 i + u.1)
-
-/-- First spatial band, with index i starting at zero. -/
-def grid {k : ℕ} (i : Fin k) : ℝ := 1/4 + ((i.val:ℝ) + 1/2)/(12*k)
-
-/-- A category triple emits a pair of point counts. -/
-def offspring (x : ℕ × ℕ × ℕ) : ℕ × ℕ := (x.1 + x.2.2, x.2.1 + x.2.2)
-
-/-- The output measure, keeping multiplicities. Set d = 2 for the original
-two bands and d = 3 for the displaced second band. -/
-def scatter (d : ℝ) {k : ℕ} (x : Fin k → ℕ × ℕ) : Measure ℝ :=
-  ∑ i, ((x i).1 • Measure.dirac (grid i) + (x i).2 • Measure.dirac (d * grid i))
-
-/-- The actual map from triples to the two bands of the paper. -/
-def emit {k : ℕ} (x : Fin k → ℕ × ℕ × ℕ) := scatter 2 (offspring ∘ x)
-
-/-- Marginal spatial law of the angular model. -/
-def gridSource (a c : ℝ) (k : ℕ) (π : Measure UnitAddCircle) :=
-  (π.prod (uniformArray k)).map (fun u => emit (observed a c k u))
-
-/-- Joint spatial law with the shift kept in the observation. -/
-def gridJoint (a c : ℝ) (k : ℕ) (π : Measure UnitAddCircle) :=
-  (π.prod (uniformArray k)).map (fun u => (u.1, emit (observed a c k u)))
-
-/-- Independent Poisson categories at each germ, with the same offspring rule. -/
-def gridTarget (a c : ℝ) (k : ℕ) :=
-  (Measure.pi (fun _ : Fin k => target a c k)).map emit
 
 end
 

@@ -14,37 +14,6 @@ open MeasureTheory ProbabilityTheory Set
 open scoped ENNReal NNReal
 
 noncomputable section
-@[expose] public section
-
-/-- Coordinatewise sum of the three arrival counts over all sites. -/
-def aggregate {k : ℕ} (x : Fin k → ℕ × ℕ × ℕ) : ℕ × ℕ × ℕ :=
-  (∑ i, (x i).1, ∑ i, (x i).2.1, ∑ i, (x i).2.2)
-
-/-- The two observed counts, which also count points in the two spatial bands. -/
-def pairCounts {k : ℕ} (x : Fin k → ℕ × ℕ × ℕ) := offspring (aggregate x)
-
-/-- Total number of emitted points. -/
-def points (x : ℕ × ℕ × ℕ) := (offspring x).1 + (offspring x).2
-
-/-- Limiting category counts, with means a−b, a−b and b. -/
-def combined (a c : ℝ) := triple (a-overlap a c) (overlap a c)
-
-/-- Limiting bivariate Poisson law on the two band counts. -/
-def pairLimit (a c : ℝ) := (combined a c).map offspring
-
-/-- Limiting law of the total point count. -/
-def pointLimit (a c : ℝ) := (combined a c).map points
-
-/-- Marginal source law of the two band counts. -/
-def pairSource (a c : ℝ) (k : ℕ) (π : Measure UnitAddCircle) :=
-  (π.prod (uniformArray k)).map (fun u => pairCounts (observed a c k u))
-
-/-- Marginal source law of the total point count. -/
-def pointSource (a c : ℝ) (k : ℕ) (π : Measure UnitAddCircle) :=
-  (π.prod (uniformArray k)).map (fun u => points (aggregate (observed a c k u)))
-
-end
-
 public section
 
 theorem poisson_zero : poissonMeasure 0 = Measure.dirac 0 := by

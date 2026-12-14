@@ -22,26 +22,12 @@ open scoped ENNReal NNReal
 noncomputable section
 @[expose] public section
 
-/-- One independent triple of Poisson counts with rates s, s, t. -/
-def triple (s t : ℝ) : Measure (ℕ × ℕ × ℕ) :=
-  (poissonMeasure s.toNNReal).prod
-    ((poissonMeasure s.toNNReal).prod (poissonMeasure t.toNNReal))
-
-/-- The categorical target for one grid location. -/
-def target (a c : ℝ) (k : ℕ) := triple (singleRate a c k) (sharedRate a c k)
-
 /-- A measure on the four possible source vectors. -/
 def four (z s t : ℝ) : Measure (ℕ × ℕ × ℕ) :=
   ENNReal.ofReal z • Measure.dirac (0,0,0) +
   ENNReal.ofReal s • Measure.dirac (1,0,0) +
   ENNReal.ofReal s • Measure.dirac (0,1,0) +
   ENNReal.ofReal t • Measure.dirac (0,0,1)
-
-/-- Exact one-coordinate loss at activation probability q. -/
-def loss (q : ℝ) := q * (1 - Real.exp (-q))
-
-/-- Independent repetition of the one-coordinate common mass. -/
-def errorBound (a c : ℝ) (k : ℕ) := 1 - (1 - loss (active a c k)) ^ k
 
 /-- The mass common to the categorical source and independent Poisson arrivals. -/
 def common (a c : ℝ) (k : ℕ) : Measure (ℕ × ℕ × ℕ) :=

@@ -1,0 +1,32 @@
+{
+  "lattice_poisson_flows_v2_1_en.pdf": {
+    "doi": "10.5281/zenodo.22876520",
+    "md5": "69b384d0e07dae9c7f29067029e6a773",
+    "sha256": "50d9d7b9a33ab7b90d03c42fafc6375016ee1e1a743a986bee71ac92f9ff1636"
+  },
+  "lattice_poisson_flows_v2_1_technical_companion_en.pdf": {
+    "doi": "10.5281/zenodo.22876520",
+    "md5": "2098f3e70df02c7438ebcc4b56425795",
+    "sha256": "d5488bd899db27070b90a28eb4fa41029df5f380a1c46a34c6424b0dc3a90a3b"
+  },
+  "moving_prime_environments_v1_en.pdf": {
+    "doi": "10.5281/zenodo.22878806",
+    "md5": "f4d0cf54fb076bfd700c92f942d85c79",
+    "sha256": "cb43ea1d6e854c23f12c67d91d6e50dc159ae4b97a499c42bad1157516bd6819"
+  },
+  "paper_c_version_3_en(1).pdf": {
+    "doi": "10.5281/zenodo.22872154",
+    "md5": "8915ad18299094f740f4be6d367bb9d0",
+    "sha256": "365dc309cc54ae7b957cff247093d2d58db9ab1333d36054b9b465473bee0db7"
+  },
+  "paper_c_version_3_technical_companion_en(1).pdf": {
+    "doi": "10.5281/zenodo.22872154",
+    "md5": "9157b1a042dadf3220134fc1b4d8d887",
+    "sha256": "31f286e642c97b81303b2c7b8f055858c46941d8f7ba5dae605cfccd52f36207"
+  },
+  "poisson_laws_arithmetic_clusters_v1_1_en.pdf": {
+    "doi": "10.5281/zenodo.22877400",
+    "md5": "2922a88b79afc65c8deded96978096f2",
+    "sha256": "d7e059c952978aa5c9ee669f3fe5b936f8cd4e7b97319f65b5a4e3c0960425c3"
+  }
+}

@@ -2,3 +2,11 @@ module
 
 public import RareEventsOverview.Bands
 public import RareEventsOverview.Contraction
+public import RareEventsOverview.Affine
+public import RareEventsOverview.Examples
+public import RareEventsOverview.PrimeIntensity
+public import RareEventsOverview.Budget
+public import RareEventsOverview.Cores
+public import RareEventsOverview.OverlapSeries
+public import RareEventsOverview.PoissonStability
+public import RareEventsOverview.Starts

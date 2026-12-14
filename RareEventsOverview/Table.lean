@@ -18,15 +18,6 @@ noncomputable section
 
 @[expose] public section
 
-/-- Per-germ rate of either single-hit category. -/
-def singleRate (a c : ℝ) (k : ℕ) := (a-overlap a c)/k
-
-/-- Per-germ rate of simultaneous hits. -/
-def sharedRate (a c : ℝ) (k : ℕ) := overlap a c/k
-
-/-- Probability of at least one hit at a germ, on the stated scales. -/
-def active (a c : ℝ) (k : ℕ) := (2*a-overlap a c)/k
-
 theorem overlap_bounds {a : ℝ} (ha : 0 ≤ a) (c : ℝ) :
     0 ≤ overlap a c ∧ overlap a c ≤ a ∧ a-|c| ≤ overlap a c :=
   ⟨le_max_right _ _,max_le (by linarith [abs_nonneg c]) ha, le_max_left _ _⟩

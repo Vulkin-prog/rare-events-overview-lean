@@ -20,13 +20,6 @@ noncomputable section
 def bern (q : ℝ) : Measure ℕ :=
   ENNReal.ofReal (1-q) • Measure.dirac 0 + ENNReal.ofReal q • Measure.dirac 1
 
-/-- Number of arrivals at one site, before the offspring map. -/
-def arrivals (x : ℕ × ℕ × ℕ) := x.1+x.2.1+x.2.2
-
-/-- One if the site is occupied, zero otherwise. -/
-def occupied : ℕ × ℕ × ℕ → ℝ :=
-  ({(0,0,0)}ᶜ : Set (ℕ × ℕ × ℕ)).indicator 1
-
 end
 
 public section

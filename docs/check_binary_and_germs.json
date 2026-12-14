@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "script_sha256": "c707539ca45ea59f3d66e9fbf46842308a386b54ae023b1c0af3f38da243e043",
+  "assertions": {
+    "four_germs": 7,
+    "early_void_exponents": 2,
+    "binary_ranks": 3,
+    "equivalent_run_encodings": 512,
+    "binary_probabilities": 3,
+    "square_product": 1,
+    "even_boundary": 8,
+    "critical_exponent_algebra": 4
+  },
+  "total_assertions": 540,
+  "four_germ_example": {
+    "enumerated_configurations": 256,
+    "mean_A": "1",
+    "mean_B": "1",
+    "covariance": "1/4",
+    "variance_total": "2",
+    "void_probability": "625/4096",
+    "target_void_exponent": "3/2"
+  },
+  "binary_example": {
+    "values": [
+      99,
+      100,
+      101,
+      102,
+      66,
+      67,
+      68,
+      69
+    ],
+    "all_primes_including_even_valuations": [
+      2,
+      3,
+      5,
+      11,
+      17,
+      23,
+      67,
+      101
+    ],
+    "enumerated_sign_assignments": 256,
+    "individual_ranks": [
+      3,
+      3
+    ],
+    "joint_rank": 5,
+    "joint_probability": "1/32",
+    "square_root": 6732
+  },
+  "scope": "Exact finite examples and exponent algebra. Not a proof of a uniform asymptotic bound, a new theorem, or a rerun of reviewer code."
+}

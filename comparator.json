@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "RareEventsOverview.Results.source_table",
+    "RareEventsOverview.Results.observed_joint_law",
+    "RareEventsOverview.Results.one_distance",
+    "RareEventsOverview.Results.joint_readout",
+    "RareEventsOverview.Results.grid_comparison",
+    "RareEventsOverview.Results.counts_comparison",
+    "RareEventsOverview.Results.count_convergence",
+    "RareEventsOverview.Results.marginal_laws",
+    "RareEventsOverview.Results.hermite_law",
+    "RareEventsOverview.Results.independent_bound",
+    "RareEventsOverview.Results.target_occupancy",
+    "RareEventsOverview.Results.source_void",
+    "RareEventsOverview.Results.reference_convergence",
+    "RareEventsOverview.Results.wrong_reference",
+    "RareEventsOverview.Results.moved_source_distance",
+    "RareEventsOverview.Results.moved_target_distance"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

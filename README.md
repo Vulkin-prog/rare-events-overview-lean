@@ -1,11 +1,35 @@
-# Rare events in multiplicative sequences: Poisson laws, clusters, and observation
+# Rare events in multiplicative sequences
 
-Lean 4 project for Brice Pouly’s [paper on Zenodo](https://doi.org/10.5281/zenodo.22880994). The target is a single Palomar record covering this paper.
+Brice Pouly’s [exposition on Zenodo](https://doi.org/10.5281/zenodo.22880994) asks how two disjoint windows can each have a Poisson limit of mean one while their joint void probability tends to $e^{-3/2}$. The [circle experiment](RareEventsOverview/Model.lean) tracks the shared input from which the two hits arise.
 
-**Status — Proposition 2.1 proved.** [Grid.lean](RareEventsOverview/Grid.lean) proves the marginal and joint claims for the actual shifted inputs. The assumptions allow equality in the weaker restriction $k \ge a+|c|$. The [research log](docs/findings.md) describes the sharper bound. Run `lake exe cache get` and `lake build` for Lean. Sections 1 and 2 have supporting proofs, including [exact distances for the moved band](RareEventsOverview/Bands.lean), [occupancy](RareEventsOverview/Arrivals.lean), [the generating function](RareEventsOverview/PoissonMoments.lean) and [the wrong-limit test](RareEventsOverview/Voids.lean). Survey illustrations and the article review are in progress.
+**One Palomar candidate, sixteen statements.** The [statement file](Challenge.lean) and [proofs](Solution.lean) cover the paper’s own Proposition 2.1, the three category counts, the Poisson marginals, the Hermite total, the void obstruction and the spatial effect of moving one family of points. The [coverage map](docs/coverage.md) separates these results and the supporting calculations from the research theorems cited in the exposition. The record has not been submitted.
 
-The [concordance](docs/concordance.md) locates 3 statement environments by PDF page and TeX file. The edition, archive and PDF digests are fixed in the [source manifest](docs/source.json). Run `python3 scripts/check_sources.py` to verify the release.
+For $b=(a-|c|)_+$, $q=(2a-b)/k$ and $D=q(1-e^{-q})$, the same-grid bound, jointly with any common shift, is
 
-The toolchain is [Lean 4.37.0-rc2](lean-toolchain), with Mathlib at the corresponding release candidate. The [research log](docs/findings.md) tracks changes to hypotheses, mathematical improvements, corrections and obstacles as proofs are developed.
+$$
+d_{\mathrm{TV}}\le 1-(1-D)^k\le kD\le (2a-b)^2/k.
+$$
 
-Software is licensed under [Apache-2.0](LICENSE). The paper and its headings retain [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). OpenAI Codex (GPT-6) prepared the index and project files at the author’s request.
+It holds for $k\ge a+|c|$ with $a>0$. Moving the second band preserves the family counts. Its exact TV cost is $1-(1-a/k)^k$ in the source and $1-e^{-a}$ in the target. See the [research log](docs/findings.md).
+
+## Replay
+
+Use [Lean v4.37.0-rc2](lean-toolchain), the pinned [Lake manifest](lake-manifest.json) and Python 3.11 or newer. The comparator runs on Linux with its required sandbox and checker binaries.
+
+```sh
+lake exe cache get
+lake build
+python3 scripts/axioms.py --check
+lake comparator --paranoid --json
+```
+
+The 16 proof placeholders in Challenge are the named tasks. Solution and the research library have none. [The comparator](docs/comparator-report.json) accepted all sixteen locally with six successful kernel reports. The [axiom inventory](docs/axioms.json) checks 288 named declarations including instances against `propext`, `Classical.choice` and `Quot.sound`. See the [local validation](docs/validation.json) and [Verso rendering](docs/rendering.json). Palomar runs its own checks and review.
+
+## Editions and evidence
+
+* The [source manifest](docs/source.json) and [concordance](docs/concordance.md) identify the Zenodo release. Run `python3 scripts/check_sources.py` to verify it.
+* [Source locators](docs/source-locators.csv) give 41 page references. Supply the six [pinned PDFs](docs/locator-sources.json) to `python3 scripts/check_locators.py DIRECTORY`. It uses `pdftotext`.
+* [Literature review](docs/bibliography.md) records new citations, exact passages and access limits.
+* Reproduce the original finite diagnostics with `python3 paper/diagnostics/check_binary_and_germs.py --output /tmp/binary.json` and `python3 paper/diagnostics/check_elementary_calculations.py --output /tmp/elementary.json`. See the [540 checks](docs/check_binary_and_germs.json) and [4,187 checks](docs/check_elementary_calculations.json).
+
+The Lean development and new scripts use [Apache-2.0](LICENSE). The manuscript, its original diagnostics and the quoted headings retain [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [provenance and reuse](docs/reuse.md) and [formalization metadata](formalization.yaml). OpenAI Codex (GPT-6) assisted at the author’s request.

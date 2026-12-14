@@ -20,19 +20,8 @@ open scoped ENNReal NNReal
 noncomputable section
 @[expose] public section
 
-/-- The second population moves from the second band to the third. -/
-def moved {k : ℕ} (x : Fin k → ℕ × ℕ × ℕ) := scatter 3 (offspring ∘ x)
-
 /-- Width-1/6 band occupied by the second population before the move. -/
 def middleBand := Ioo (1/2:ℝ) (2/3)
-
-/-- The displaced spatial comparison law. -/
-def movedTarget (a c : ℝ) (k : ℕ) :=
-  (Measure.pi (fun _ : Fin k => target a c k)).map moved
-
-/-- The same displacement in the original angular model. -/
-def movedSource (a c : ℝ) (k : ℕ) (π : Measure UnitAddCircle) :=
-  (π.prod (uniformArray k)).map (fun u => moved (observed a c k u))
 
 end
 

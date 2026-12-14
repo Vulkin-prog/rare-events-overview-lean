@@ -1,6 +1,6 @@
 name = "RareEventsOverview"
 version = "0.1.0"
-defaultTargets = ["RareEventsOverview"]
+defaultTargets = ["RareEventsOverview", "Challenge", "Solution"]
 
 [[require]]
 name = "mathlib"
@@ -9,3 +9,11 @@ rev = "v4.37.0-rc2"
 
 [[lean_lib]]
 name = "RareEventsOverview"
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

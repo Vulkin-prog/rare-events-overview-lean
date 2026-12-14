@@ -1,0 +1,42 @@
+exposition_section,work,file,doi,source_locator,page,role
+3.3,Long runs and rare patterns,paper_c_version_3_en(1).pdf,10.5281/zenodo.22872154,Theorem 1.1,3,critical signed field
+3.3,Long runs and rare patterns,paper_c_version_3_en(1).pdf,10.5281/zenodo.22872154,Theorem 1.2,4,boundary/bulk probability
+3.2,Long runs and rare patterns,paper_c_version_3_en(1).pdf,10.5281/zenodo.22872154,Lemma 2.1,9,affine probability
+3.2,Long runs and rare patterns,paper_c_version_3_en(1).pdf,10.5281/zenodo.22872154,Lemma 2.2,9,even subsets and square products
+3.2,Long runs and rare patterns,paper_c_version_3_en(1).pdf,10.5281/zenodo.22872154,Theorem 3.1,13,critical specialization of weighted two-window profile
+3.2,Long runs and rare patterns,paper_c_version_3_en(1).pdf,10.5281/zenodo.22872154,Section 3.1,13,square-product example
+3.2,Long runs and rare patterns,paper_c_version_3_en(1).pdf,10.5281/zenodo.22872154,Lemma 3.20,24,terminal determinants
+3.2,Long runs and rare patterns,paper_c_version_3_en(1).pdf,10.5281/zenodo.22872154,Lemma 3.21,25,partner count and container
+3.2,Long runs and rare patterns,paper_c_version_3_en(1).pdf,10.5281/zenodo.22872154,Lemma 3.22,25,shifted kernel energy
+3.2,Long runs and rare patterns,paper_c_version_3_en(1).pdf,10.5281/zenodo.22872154,Proposition 3.23,26,terminal assembly
+4.3,Long runs and rare patterns,paper_c_version_3_en(1).pdf,10.5281/zenodo.22872154,Proposition 4.2,31,hard scales
+5.2,Long runs and rare patterns,paper_c_version_3_en(1).pdf,10.5281/zenodo.22872154,Theorem 5.1,33,prescribed dictionaries
+5.2,Long runs and rare patterns,paper_c_version_3_en(1).pdf,10.5281/zenodo.22872154,Theorem 5.3,35,typical dictionaries
+3.1;4.3,Long runs and rare patterns,paper_c_version_3_en(1).pdf,10.5281/zenodo.22872154,Theorem 7.7,53,complete growing-prefix comparison
+5.1,Long runs and rare patterns,paper_c_version_3_en(1).pdf,10.5281/zenodo.22872154,Corollary 7.8a,56,empirical count
+5.1,Long runs and rare patterns,paper_c_version_3_en(1).pdf,10.5281/zenodo.22872154,Remark 7.8b,58,fixed-local-field obstruction
+3.1,Long runs and rare patterns — technical companion,paper_c_version_3_technical_companion_en(1).pdf,10.5281/zenodo.22872154,Proposition F.5,31,reciprocal pivot estimate
+3.1,Long runs and rare patterns — technical companion,paper_c_version_3_technical_companion_en(1).pdf,10.5281/zenodo.22872154,Proposition F.7,33,exact forced conditional law
+3.4,Arithmetic clusters,poisson_laws_arithmetic_clusters_v1_1_en.pdf,10.5281/zenodo.22877400,Section 2.7,11,joint smoothing
+3.4,Arithmetic clusters,poisson_laws_arithmetic_clusters_v1_1_en.pdf,10.5281/zenodo.22877400,Theorem 3.1,12,prime-source correction
+3.4,Arithmetic clusters,poisson_laws_arithmetic_clusters_v1_1_en.pdf,10.5281/zenodo.22877400,Lemma 3.2,13,failure of two bases
+3.4,Arithmetic clusters,poisson_laws_arithmetic_clusters_v1_1_en.pdf,10.5281/zenodo.22877400,Lemma 3.3,13,exceptional-pair cost
+3.5,Arithmetic clusters,poisson_laws_arithmetic_clusters_v1_1_en.pdf,10.5281/zenodo.22877400,Theorem 4.1,19,finite-environment kernel
+3.5,Arithmetic clusters,poisson_laws_arithmetic_clusters_v1_1_en.pdf,10.5281/zenodo.22877400,Theorem 5.1,22,fixed-phase classification
+2.3,Arithmetic clusters,poisson_laws_arithmetic_clusters_v1_1_en.pdf,10.5281/zenodo.22877400,Section 6.4,28,first-active and deficit antecedent
+3.5,Moving prime environments,moving_prime_environments_v1_en.pdf,10.5281/zenodo.22878806,Theorem 3.1,12,overlap criterion
+2.3,Moving prime environments,moving_prime_environments_v1_en.pdf,10.5281/zenodo.22878806,Theorem 3.3,14,anchor and filling bound
+3.5,Moving prime environments,moving_prime_environments_v1_en.pdf,10.5281/zenodo.22878806,Proposition 5.2,19,effective subgroups
+3.5,Moving prime environments,moving_prime_environments_v1_en.pdf,10.5281/zenodo.22878806,Theorem 5.4,20,profile limits
+4.1,Moving prime environments,moving_prime_environments_v1_en.pdf,10.5281/zenodo.22878806,Theorem 8.4,30,spatial identification
+4.1,Moving prime environments,moving_prime_environments_v1_en.pdf,10.5281/zenodo.22878806,Theorem 10.1,34,interior visibility
+4.1,Moving prime environments,moving_prime_environments_v1_en.pdf,10.5281/zenodo.22878806,Theorem 12.2,43,fully marked identification
+4.2,Records and scale flows,lattice_poisson_flows_v2_1_en.pdf,10.5281/zenodo.22876520,Section 1.1,2,record example
+4.3,Records and scale flows,lattice_poisson_flows_v2_1_en.pdf,10.5281/zenodo.22876520,Input 2.1,8,binary arithmetic input
+4.3,Records and scale flows,lattice_poisson_flows_v2_1_en.pdf,10.5281/zenodo.22876520,Corollary 2.2,8,common observation
+4.3,Records and scale flows,lattice_poisson_flows_v2_1_en.pdf,10.5281/zenodo.22876520,Theorem 2.3,9,shell comparison
+4.3,Records and scale flows,lattice_poisson_flows_v2_1_en.pdf,10.5281/zenodo.22876520,Theorem 2.4,10,observable record history
+4.2,Records and scale flows,lattice_poisson_flows_v2_1_en.pdf,10.5281/zenodo.22876520,Theorem 4.5,18,visible paths
+4.3,Records and scale flows,lattice_poisson_flows_v2_1_en.pdf,10.5281/zenodo.22876520,Theorem 5.2,21,history and terminal block
+4.3,Records and scale flows,lattice_poisson_flows_v2_1_en.pdf,10.5281/zenodo.22876520,Theorem 6.1,22,physical occupation
+5.2,Records and scale flows — technical companion,lattice_poisson_flows_v2_1_technical_companion_en.pdf,10.5281/zenodo.22876520,Appendix B,6,proof route for recognition

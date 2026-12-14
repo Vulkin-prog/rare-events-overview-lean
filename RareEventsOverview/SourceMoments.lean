@@ -26,9 +26,6 @@ def firstCount (x : ℕ × ℕ) : ℝ := x.1
 /-- Count the second family as a real-valued random variable. -/
 def secondCount (x : ℕ × ℕ) : ℝ := x.2
 
-/-- Add independently over k sites. -/
-def sumSites {α : Type} (k : ℕ) (f : α → ℝ) (x : Fin k → α) := ∑ i, f (x i)
-
 end
 
 public section

@@ -1,8 +1,6 @@
 module
 
-public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
-public import Mathlib.MeasureTheory.Measure.GiryMonad
-public import Mathlib.MeasureTheory.Constructions.Pi
+public import RareEventsOverview.Model
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
@@ -20,31 +18,6 @@ open MeasureTheory Set
 open scoped ENNReal
 
 noncomputable section
-@[expose] public section
-
-/-- The angular overlap before rescaling by the number of germs. -/
-def overlap (a c : ℝ) : ℝ := max (a - |c|) 0
-
-/-- The real representative in the fundamental domain (−1/2,1/2]. -/
-def angle (x : UnitAddCircle) : ℝ := (AddCircle.equivIoc 1 (-1/2) x).val
-
-/-- An open arc using the representative in (−1/2,1/2]. -/
-def arc (l u : ℝ) : Set UnitAddCircle := angle ⁻¹' Ioo l u
-
-/-- The actual two indicators, retained as counts of the three active
-categories (first only, second only, both). The origin means no hit. -/
-def category (r d : ℝ) (x : UnitAddCircle) : ℕ × ℕ × ℕ := by
-  classical
-  exact if x ∈ arc (-r) r then
-      if x + (d : UnitAddCircle) ∈ arc (-r) r then (0,0,1) else (1,0,0)
-    else if x + (d : UnitAddCircle) ∈ arc (-r) r then (0,1,0) else (0,0,0)
-
-/-- Source category law of one germ with radius a/(2k) and offset c/k. -/
-def source (a c : ℝ) (k : ℕ) : Measure (ℕ × ℕ × ℕ) :=
-  (volume : Measure UnitAddCircle).map (category (a/(2*k)) (c/k))
-
-end
-
 public section
 
 instance circleProbability : IsProbabilityMeasure (volume : Measure UnitAddCircle) :=

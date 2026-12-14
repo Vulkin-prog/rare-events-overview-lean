@@ -1,0 +1,2553 @@
+{
+  "RareEventsOverview.Results.count_convergence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.Results.counts_comparison": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.Results.grid_comparison": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.Results.hermite_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.Results.independent_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.Results.joint_readout": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.Results.marginal_laws": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.Results.moved_source_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.Results.moved_target_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.Results.observed_joint_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.Results.one_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.Results.reference_convergence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.Results.source_table": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.Results.source_void": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.Results.target_occupancy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.Results.wrong_reference": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.WindowBits": {
+    "axioms": [],
+    "file": "RareEventsOverview/Examples.lean",
+    "kind": "abbrev"
+  },
+  "RareEventsOverview.active": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.affineProbability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Affine.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.aggregate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.aggregate_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Aggregate.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.aggregate_readout": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Aggregate.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.angle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.angle_coe": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Angles.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.arc": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.arc_length": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Angles.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.arrivals": {
+    "axioms": [],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.band_values": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Bands.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.base_to_cluster": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Laws.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.base_to_independent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Laws.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.bern": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Arrivals.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.bern_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Arrivals.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.bern_prob": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Arrivals.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.beta_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.binary_card": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Affine.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.binary_uniform_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Forcing.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.block_difference": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PrimeIntensity.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.category": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.channelA": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Channels.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.channelHeight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Channels.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.channel_gap_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/OverlapSeries.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.circleProbability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Angles.lean",
+    "kind": "instance"
+  },
+  "RareEventsOverview.clockScale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.clock_grows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.clusterProbability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Laws.lean",
+    "kind": "instance"
+  },
+  "RareEventsOverview.cluster_grid_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Laws.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.combined": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.combinedProbability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Laws.lean",
+    "kind": "instance"
+  },
+  "RareEventsOverview.common": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cells.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.common_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cells.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.common_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cells.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.compatible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Affine.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.core": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cores.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.count_convergence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Voids.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.counts_comparison": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Aggregate.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.cutLength": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.cutSteps": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.cut_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.cut_steps_relative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/ClockLimits.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.deficit_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Laws.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.density_arc": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Density.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.density_moments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Density.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.descendant_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cores.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.duration": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.duration_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Shells.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.duration_equivalent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/ClockLimits.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.duration_grows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/ClockLimits.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.dyadic_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PoissonStability.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.dyadic_prime_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PrimeIntensity.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.emit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.empty_band": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Bands.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.energy_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Examples.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.errorBound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.error_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cells.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.error_tendsto": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Voids.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.event_abs_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Variation.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.event_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Variation.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.eventually_large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.exceptional": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cores.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.factorizations": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RareEventsOverview/Examples.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.fiber_card": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Affine.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.firstCount": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/SourceMoments.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.four": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cells.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.fourFinite": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cells.lean",
+    "kind": "instance"
+  },
+  "RareEventsOverview.four_arrivals": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Arrivals.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.four_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cells.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.four_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cells.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.four_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/SourceMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.four_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/SourceMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.four_stats": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/SourceMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.four_variance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/SourceMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.gap_at_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Voids.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.gap_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Voids.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.graph_restriction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Forcing.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.grid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.gridJoint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.gridSource": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.gridTarget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.gridTargetProbability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Laws.lean",
+    "kind": "instance"
+  },
+  "RareEventsOverview.grid_band": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Grid.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.grid_comparison": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Grid.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.grid_injective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Grid.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.hard_scale_comparison": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Budget.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.height_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Channels.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.hermite": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.hermite_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Laws.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.hermite_variance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PoissonMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.horizon": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.horizon_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Shells.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.independentGrid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.independent_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Laws.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.independent_start": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Starts.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.initial": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.initial_block": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Examples.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.initial_floor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Shells.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.initial_fraction_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/ClockLimits.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.initial_intensity_grows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/ClockLimits.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.initial_intensity_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/ClockLimits.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.initial_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Examples.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.initial_mesh_grows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/ClockLimits.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.intensity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.intensity_grows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/ClockLimits.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.intensity_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Shells.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.isSplit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cores.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.joint_common": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Variation.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.joint_pgf": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PoissonMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.joint_readout": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Grid.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.kernel_contraction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Contraction.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.last_physical_fraction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/ClockLimits.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.le_of_singletons": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Variation.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.limit_variance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PoissonMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.logPrimitive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Density.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.logSize": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.log_power_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.log_scale_relative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/ClockLimits.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.log_size_grows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.log_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Density.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.loss_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cells.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.map_common": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Variation.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.marginal_laws": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Laws.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.marginal_readout": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Grid.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.marginal_stats": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PoissonMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.measurable_angle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Angles.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.measurable_arc": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Angles.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.measurable_category": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Angles.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.measurable_observed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Grid.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.measurable_shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Grid.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.mesh": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.mesh_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Shells.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.mesh_product_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/ClockLimits.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.mesh_raw": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Shells.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.middleBand": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Bands.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.midpoint_overlap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Table.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.move_variation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Bands.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.moved": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.movedSource": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.movedTarget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.moved_source_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Bands.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.moved_target_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Bands.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.observation_contraction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Contraction.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.observed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.observed_joint_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Grid.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.observed_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Grid.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.occupied": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.offspring": {
+    "axioms": [],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.one_arrival_laws": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Arrivals.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.one_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cells.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.one_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cells.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.optimal_common": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Contraction.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.overlap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.overlap_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Table.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.overlap_length": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Angles.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.pairCounts": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.pairLimit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.pairLimitProbability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Laws.lean",
+    "kind": "instance"
+  },
+  "RareEventsOverview.pairSource": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.pair_source_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/SourceMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.pair_stats": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PoissonMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.pair_sum_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/SourceMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.pair_sum_second": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/SourceMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.physical_clock": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.pointLimit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.pointLimitProbability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Laws.lean",
+    "kind": "instance"
+  },
+  "RareEventsOverview.pointSource": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.pointSourceProbability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Voids.lean",
+    "kind": "instance"
+  },
+  "RareEventsOverview.point_source_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Voids.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.point_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/SourceMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.point_void_event": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Voids.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.points": {
+    "axioms": [],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.poisson_first_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PoissonMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.poisson_increment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PoissonStability.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.poisson_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Laws.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.poisson_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PoissonMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.poisson_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PoissonMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.poisson_pgf": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PoissonMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.poisson_scaled_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Aggregate.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.poisson_second_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PoissonMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.poisson_stability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PoissonStability.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.poisson_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Aggregate.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.poisson_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PoissonStability.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.poisson_variance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PoissonMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.poisson_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Aggregate.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.power_common": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Variation.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.power_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Variation.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.power_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Variation.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.primeBlock": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PrimeIntensity.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.primeMass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Density.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.prime_intensities": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PrimeIntensity.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.primitive_continuous": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Density.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.primitive_deriv": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Density.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.private_forcing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Forcing.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.prod_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Variation.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.rates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Table.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.reciprocal_summable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Channels.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.recognition": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Examples.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.recordList": {
+    "axioms": [],
+    "file": "RareEventsOverview/Examples.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.record_example": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Examples.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.reference_convergence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Voids.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.relation_rank": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Affine.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.relations": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Affine.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.scaleComparison": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Budget.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.scale_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.scale_relative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/ClockLimits.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.scale_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.scatter": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.secondCount": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/SourceMoments.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.separate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.separateProbability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Laws.lean",
+    "kind": "instance"
+  },
+  "RareEventsOverview.separate_maps": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Aggregate.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.sharedRate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.shell_log_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Budget.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.shells": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Grid.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.shift_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Grid.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.shifted_arc": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Angles.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.sign_identities": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RareEventsOverview/Starts.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.singleRate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.sites_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/SourceMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.sites_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/SourceMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.sites_variance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/SourceMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.size_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Clocks.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.source": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.sourceProbability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Angles.lean",
+    "kind": "instance"
+  },
+  "RareEventsOverview.source_four": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cells.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.source_moments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/SourceMoments.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.source_table": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Table.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.source_void": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Voids.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.split_arrays": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Aggregate.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.split_cross": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cores.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.split_exists": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cores.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.split_unique": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cores.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.startEvent": {
+    "axioms": [],
+    "file": "RareEventsOverview/Starts.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.strict_prime_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PrimeIntensity.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.sumSites": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.summable_box": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Channels.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.target": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.targetProbability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cells.lean",
+    "kind": "instance"
+  },
+  "RareEventsOverview.target_occupancy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Arrivals.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.target_table": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cells.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.target_void": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Voids.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.total_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Voids.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.triple": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.tripleProbability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cells.lean",
+    "kind": "instance"
+  },
+  "RareEventsOverview.triple_arrivals": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Arrivals.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.triple_hermite": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Laws.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.triple_marginals": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Laws.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.triple_table": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Cells.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.unconditional_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Budget.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.uniformArray": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.uniformProbability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Grid.lean",
+    "kind": "instance"
+  },
+  "RareEventsOverview.unoccupied_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Bands.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.vanishing_share": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/PrimeIntensity.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.variation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Model.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.variation_greatest": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Contraction.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.variation_le_of_common": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Variation.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.variation_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Voids.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.variation_triangle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Variation.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.visible": {
+    "axioms": [],
+    "file": "RareEventsOverview/Examples.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.weightedGap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/OverlapSeries.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.weighted_gap_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/OverlapSeries.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.weighted_relations": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Affine.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.win100": {
+    "axioms": [],
+    "file": "RareEventsOverview/Examples.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.win67": {
+    "axioms": [],
+    "file": "RareEventsOverview/Examples.lean",
+    "kind": "def"
+  },
+  "RareEventsOverview.window_counts": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Examples.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.window_fits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Channels.lean",
+    "kind": "theorem"
+  },
+  "RareEventsOverview.wrong_reference": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RareEventsOverview/Voids.lean",
+    "kind": "theorem"
+  }
+}

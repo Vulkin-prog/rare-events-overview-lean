@@ -1,0 +1,70 @@
+version: v0.4
+project:
+  name: Rare events in multiplicative sequences
+  description: A common random shift on the circle leaves the full array of categorical hits independent
+    of the shift. A sharp one-germ calculation gives a product bound in total variation for all measurable
+    observations and in particular for the spatial point measure with multiplicity. The limiting pair
+    has Poisson marginals and a common Poisson component. Its sum is Hermite. We prove the void obstruction,
+    distinguish arrivals from occupied sites, and determine the exact effect of moving one spatial band.
+    Auxiliary modules verify the elementary arithmetic examples and deterministic record parameters.
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  responsible_maintainers:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.PR
+  - math.NT
+sources:
+- title: 'Rare events in multiplicative sequences: Poisson laws, clusters, and observation'
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  id: https://doi.org/10.5281/zenodo.22880994
+  type: paper
+  relationship: formalizes
+  location: Sections 1 and 2, especially Proposition 2.1, the common-shift comparison and the two-band
+    experiment. Additional elementary calculations in Sections 3 and 4 are in the library.
+  note: This is an exposition. Its two panels labelled Result from the corpus and the other cited research
+    theorems are external references. The comparator covers the sixteen listed statements about the model.
+    The auxiliary modules have their own axiom inventory.
+  license: CC-BY-4.0
+automation:
+  methods:
+  - method: agent
+    framework: Codex
+    models:
+    - OpenAI GPT-6
+    tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc. Source comparison,
+      proof construction and local replay.
+    prompting_notes: Formalize the actual circle experiment, spatial counting measures, arbitrary distribution
+      of the shift, and the count laws. Locate every use of a result quoted from the four research articles
+      and distinguish that use from the elementary calculations.
+  notes: The formalization was developed with AI assistance at the author’s request. Author and maintainer
+    metadata identify the project owner. No personal verification of every proof by the author is claimed.
+review:
+  status: agent-reviewed
+  notes: AI-assisted proof and source review. No human peer review or registry decision is asserted.
+    The scope map records where imported arithmetic and functional limit results enter the exposition.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  scope: The proof development and Solution. Deliberate statement holes occur only in Challenge and are
+    all named in comparator.json.
+fidelity:
+  divergences: The sufficient condition on k is relaxed to k at least a plus the absolute shift, with
+    endpoints excluded. The common submeasure proof gives a product improvement and handles all measurable
+    readouts. Mean arrivals and mean occupied sites are separated. The two displaced fields are compared
+    exactly. The space of spatial measures is represented by Mathlib measures on the real line with the
+    evaluation sigma algebra. The deterministic budget accepts a general hard scale satisfying a stated
+    comparison. It does not assert a Brownian limit or the research results quoted from other works.

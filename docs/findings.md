@@ -38,3 +38,17 @@ The two count vectors agree pointwise after their bands are relabelled. [Bands.l
 ## The wrong distribution of the total
 
 The distance to every fixed reference law on natural counts converges to the corresponding distance from the Hermite law. This follows by the reverse triangle inequality. [Voids.lean](../RareEventsOverview/Voids.lean) gives this stronger conclusion and the original lower bound from the event of no points. No moment convergence is inferred from total variation. [SourceMoments.lean](../RareEventsOverview/SourceMoments.lean) and [PoissonMoments.lean](../RareEventsOverview/PoissonMoments.lean) compute the moments by separate integrability and variance arguments.
+
+## Arithmetic and clock illustrations
+
+The private-coordinate identity works for any law on a countable environment and a finite additive group. The binary calculation is recovered by taking vectors over the two-element field. The unique decomposition into an exceptional and a regular part retains all prime powers. The reciprocal height series converges for any finite list of real bases at least two. In fact the inverse height is bounded by the product of $(3/4)^{|v_i|}$. Summing this product on finite boxes gives summability. The weighted overlap equivalence uses domination by this summable bound multiplied by the interval length.
+
+The example with logarithmic density now has separate calculations of the two intensity limits, a proof of the prime proportion tending to zero, and an explicit TV estimate for changing the mean. The count comparison remains an input from the cited research article.
+
+For the clocks, the full asymptotic for the hard scale is stronger than needed. Writing $H=\log M$ and $w=\sqrt{H\log H}$, it suffices to have $w/2\le V_M\le w$ eventually. The [clock bounds](../RareEventsOverview/Shells.lean) control both floors and the ceiling. For instance $|\log\Lambda-w/4|\le2$ and $|\log(\Lambda 2^{-T})-w/8|\le3$ hold above the explicit threshold in [Clocks](../RareEventsOverview/Clocks.lean). These are deterministic results.
+
+## References and reproduction
+
+All 41 original locators led to the specified pages. Five PDF names in the supplied index had drifted. Both Long runs PDFs include the suffix (1) on Zenodo. The two Records PDFs use version 2.1 and the Arithmetic clusters PDF uses version 1.1. The updated [locator table](source-locators.csv) records the release names. These corrections preserve the four DOIs.
+
+The first independent statement comparison stopped at the grid definition. The source expressions agreed, but numeral and instance proof constants had module-specific names. [Model](../RareEventsOverview/Model.lean) places the 39 auxiliary definitions for the statements in the same order as in [Challenge](../Challenge.lean), so that the generated names agree. The comparison still checks the bodies of the definitions.

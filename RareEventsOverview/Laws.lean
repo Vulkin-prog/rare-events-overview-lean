@@ -13,23 +13,6 @@ open MeasureTheory ProbabilityTheory Set
 open scoped ENNReal NNReal
 
 noncomputable section
-@[expose] public section
-
-/-- Independent Poisson counts on the two grid points, each of mean u. -/
-def separate (u : ℝ) :=
-  (poissonMeasure u.toNNReal).prod (poissonMeasure u.toNNReal)
-
-/-- Independent Poisson counts of the original intensity, including multiplicity. -/
-def independentGrid (a : ℝ) (k : ℕ) :=
-  (Measure.pi (fun _ : Fin k => separate (a/k))).map (scatter 2)
-
-/-- A Hermite count is the sum of an independent Poisson variable and twice another. -/
-def hermite (s t : ℝ) :=
-  ((poissonMeasure s.toNNReal).prod (poissonMeasure t.toNNReal)).map
-    (fun x => x.1 + 2*x.2)
-
-end
-
 public section
 
 instance separateProbability (u : ℝ) : IsProbabilityMeasure (separate u) := by
