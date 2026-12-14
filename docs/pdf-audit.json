@@ -1,0 +1,119 @@
+{
+  "article": "paper/rare_events_en.pdf",
+  "pdf_sha256": "18b65cc08757dc9b31daa061ecb01e211e54d7cf2a6de3a996470995c9af20c5",
+  "tex_sha256": "fbc1b3164db91f3c3c367573931afb65240ee3ab65446b122c57fa9fdafe6ca6",
+  "lean_revision": "519a84fca45a938f962e379f92ce39888092dec9",
+  "pages": 16,
+  "bookmarks": 21,
+  "internal_page_links": 96,
+  "external_destinations": [
+    "https://arxiv.org/abs/1007.1526v2",
+    "https://arxiv.org/abs/1509.04167v2",
+    "https://arxiv.org/abs/1901.01847v2",
+    "https://doi.org/10.1002/wics.1398",
+    "https://doi.org/10.1007/BF00699107",
+    "https://doi.org/10.1007/s00039-011-0127-6",
+    "https://doi.org/10.1017/9781316104477",
+    "https://doi.org/10.1093/biomet/52.3-4.381",
+    "https://doi.org/10.1214/18-PS318",
+    "https://doi.org/10.1214/ss/1177012015",
+    "https://doi.org/10.2140/pjm.1960.10.1181",
+    "https://doi.org/10.30757/ALEA.v14-19",
+    "https://doi.org/10.5281/zenodo.22872154",
+    "https://doi.org/10.5281/zenodo.22876520",
+    "https://doi.org/10.5281/zenodo.22877400",
+    "https://doi.org/10.5281/zenodo.22878806",
+    "https://doi.org/10.5281/zenodo.22880994",
+    "https://github.com/Vulkin-prog/rare-events-overview-lean/blob/519a84fca45a938f962e379f92ce39888092dec9/docs/coverage.md",
+    "https://github.com/Vulkin-prog/rare-events-overview-lean/tree/519a84fca45a938f962e379f92ce39888092dec9",
+    "https://math.dartmouth.edu/~carlp/PDF/54.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5624559/",
+    "https://stoch.math.kit.edu/img/Last/lastpenrose2017.pdf"
+  ],
+  "link_check": "The embedded PDF annotations and internal page targets were inspected. The list records destinations, including links whose remote text was inaccessible.",
+  "warnings": [],
+  "words_outside_page": [],
+  "inline_references": 14,
+  "page_details": [
+    {
+      "page": 1,
+      "words": 476,
+      "link_annotations": 3
+    },
+    {
+      "page": 2,
+      "words": 369,
+      "link_annotations": 9
+    },
+    {
+      "page": 3,
+      "words": 389,
+      "link_annotations": 2
+    },
+    {
+      "page": 4,
+      "words": 484,
+      "link_annotations": 8
+    },
+    {
+      "page": 5,
+      "words": 507,
+      "link_annotations": 5
+    },
+    {
+      "page": 6,
+      "words": 529,
+      "link_annotations": 4
+    },
+    {
+      "page": 7,
+      "words": 494,
+      "link_annotations": 7
+    },
+    {
+      "page": 8,
+      "words": 433,
+      "link_annotations": 4
+    },
+    {
+      "page": 9,
+      "words": 407,
+      "link_annotations": 3
+    },
+    {
+      "page": 10,
+      "words": 520,
+      "link_annotations": 4
+    },
+    {
+      "page": 11,
+      "words": 387,
+      "link_annotations": 4
+    },
+    {
+      "page": 12,
+      "words": 472,
+      "link_annotations": 3
+    },
+    {
+      "page": 13,
+      "words": 479,
+      "link_annotations": 9
+    },
+    {
+      "page": 14,
+      "words": 443,
+      "link_annotations": 23
+    },
+    {
+      "page": 15,
+      "words": 464,
+      "link_annotations": 22
+    },
+    {
+      "page": 16,
+      "words": 474,
+      "link_annotations": 26
+    }
+  ]
+}

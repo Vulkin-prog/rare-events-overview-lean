@@ -52,3 +52,9 @@ For the clocks, the full asymptotic for the hard scale is stronger than needed. 
 All 41 original locators led to the specified pages. Five PDF names in the supplied index had drifted. Both Long runs PDFs include the suffix (1) on Zenodo. The two Records PDFs use version 2.1 and the Arithmetic clusters PDF uses version 1.1. The updated [locator table](source-locators.csv) records the release names. These corrections preserve the four DOIs.
 
 The first independent statement comparison stopped at the grid definition. The source expressions agreed, but numeral and instance proof constants had module-specific names. [Model](../RareEventsOverview/Model.lean) places the 39 auxiliary definitions for the statements in the same order as in [Challenge](../Challenge.lean), so that the generated names agree. The comparison still checks the bodies of the definitions.
+
+## Changes following critical review
+
+The revised text distinguishes disjoint-arc indicator covariance $-a^2/k^2$ at a single site from covariance $-a^2/k$ for the totals. At the endpoint of the enlarged parameter range the true overlap still agrees with the table. Beyond that range a shift of $3/5$ on the unit circle at $a=3/5$, $k=1$ gives overlap $1/5$ through the representative $-2/5$. The [rational endpoint checks](endpoint-checks.json) include this failure of unrestricted extrapolation.
+
+The fixed-reference convergence justifies replacing the lower limit in (2.9) by a limit. The bound in (2.11) also inherits the product refinement. See the [critical review](counter-review.md) and [literature record](bibliography.md).

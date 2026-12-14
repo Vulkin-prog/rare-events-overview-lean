@@ -1,0 +1,721 @@
+\documentclass[12pt,a4paper]{article}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,tabularx,array,placeins}
+\usepackage{csquotes}
+\usepackage{xcolor,tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,decorations.pathreplacing}
+\usepackage[colorlinks=true,linkcolor=blue!30!black,citecolor=blue!30!black,urlcolor=blue!30!black]{hyperref}
+\usepackage{bookmark,fancyhdr}
+\newcommand{\CorpusLink}[3]{\href{https://doi.org/10.5281/zenodo.#1}{#3 (#2)}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Rare events in multiplicative sequences}
+\fancyhead[R]{\small B. Pouly}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{1em}
+\setlength{\abovedisplayskip}{8pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{8pt plus 2pt minus 2pt}
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem*{corpusresult}{Result from the corpus}
+\newtheorem*{calculation}{Calculation}
+\newtheorem*{specialization}{A concrete specialization}
+\DeclareMathOperator{\Pois}{Pois}
+\DeclareMathOperator{\Bern}{Bern}
+\DeclareMathOperator{\PPP}{PPP}
+\DeclareMathOperator{\Leb}{Leb}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\Cov}{Cov}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\Arg}{Arg}
+\newcommand{\Pp}{\mathbb P}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\F}{\mathbb F}
+\newcommand{\T}{\mathbb T}
+\newcommand{\one}{\mathbf1}
+\newcommand{\Law}{\mathcal L}
+\newcommand{\tv}{d_{\mathrm{TV}}}
+\newcommand{\calX}{\mathcal X}
+\newcommand{\calD}{\mathcal D}
+\newcommand{\calE}{\mathcal E}
+\newcommand{\LongRunsRef}[1]{\cite[#1]{PoulyLongRuns}}
+\newcommand{\RecordsRef}[1]{\cite[#1]{PoulyLatticePoissonFlows}}
+\newcommand{\ClustersRef}[1]{\cite[#1]{PoulyArithmeticClusters}}
+\newcommand{\EnvironmentsRef}[1]{\cite[#1]{PoulyMovingPrimeEnvironments}}
+\numberwithin{equation}{section}
+\hypersetup{pdftitle={Rare events in multiplicative sequences: Poisson laws, clusters, and observation},
+ pdfauthor={Brice Pouly},pdfsubject={Poisson approximation and observations of marked configurations}}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries Rare events in multiplicative sequences\\[4pt]}
+{\Large Poisson laws, clusters, and observation\\[11pt]}
+{\large Brice Pouly\\[6pt]}
+{\small Prepared with substantial AI assistance. Details appear at the end.}
+\end{center}
+\begin{abstract}
+Two disjoint windows can each have a limiting Poisson count of mean one and yet be empty together with probability tending to $e^{-3/2}$. We trace this discrepancy to a single input that sometimes produces a point in each window. For a model on the circle we compute the exact error at one site and bound the error for the whole configuration, even when a shared random shift remains visible. Moving one family of points preserves the pair of counts. An empty-window test measures exactly how much the spatial law changes.
+
+In multiplicative sequences the inputs are indexed by primes. Four research articles explain how to force a word, count weighted relations, correct the intensity at prime sites and identify clusters that survive a change of scale. We trace these arguments to their hypotheses and show how a marked field gives rise to a record history. The elementary calculations are proved here. The arithmetic comparison and functional limit theorems are cited with their source locations.
+\end{abstract}
+
+\section{What does a rare occurrence see?}\label{sec:question}
+Choose independent fair signs at the primes and extend them completely multiplicatively:
+\begin{equation}\label{eq:model}
+ f(1)=1,\qquad f(n)=\prod_{p\mid n} f(p)^{v_p(n)},\qquad
+ \Pp(f(p)=1)=\Pp(f(p)=-1)=\tfrac12.
+\end{equation}
+Here $v_p(n)$ denotes the exponent of $p$ in $n$. The independent choices at primes force $f(n^2)=1$ and $f(2n)=f(2)f(n)$ for every positive integer $n$. In particular the model assigns signs even to integers divisible by squares.
+
+Count a long constant stretch once, at its beginning. At $x\ge2$ require a sign change between $x-1$ and $x$, followed by $L$ equal signs starting at $x$. For independent fair signs exactly two of the $2^{L+1}$ words qualify. The $N$ candidate starts thus suggest a mean $N2^{-L}$ and a critical length $L=\log_2N+O(1)$. Counting every constant window would count the same long run several times. For the related problem of long head runs see \cite{GordonSchillingWaterman1986}.
+
+In the arithmetic model \eqref{eq:model}, the independent Poisson description survives at this scale, even with signs and excess lengths recorded \LongRunsRef{Theorem 1.1}. Squares still force infinitely many signs. How much of the dependence can a long-run test detect?
+
+A second possibility appears when one input can activate two occurrences. With $a=1$ and $c=1/2$ in the experiment below, the two marginal Poisson limits have mean one. Independence would give a joint void probability $e^{-2}$. The actual limit is $e^{-3/2}$. The missing half unit in the exponent measures the intensity of shared arrivals.
+
+\subsection{Source, configuration, observation}
+The \emph{source} consists of the random inputs and the identities they satisfy. A \emph{configuration} records their occurrences, locations and any marks, such as a sign or an excess length. An \emph{observation} is a function of that configuration. Examples include a total, several window counts, a maximum and an ordered history.
+
+The law $\Pois(\lambda)$ assigns probability $e^{-\lambda}\lambda^r/r!$ to $r\in\N_0=\{0,1,\ldots\}$. For probability laws on one measurable space, put
+\[
+ \tv(P,Q)=\sup_A |P(A)-Q(A)|.
+\]
+It bounds the discrepancy in the probability of \emph{every} event on that space. If $P$ and $Q$ are compared and the same measurable observation $\Phi$ is applied to each, then
+\begin{equation}\label{eq:contraction}
+ \tv\bigl(\Law(\Phi(X)),\Law(\Phi(Y))\bigr)
+ \le \tv\bigl(\Law(X),\Law(Y)\bigr).
+\end{equation}
+The preimage $\Phi^{-1}(A)$ tests the corresponding input event. A common randomized observation also contracts this distance. Its probability of returning an outcome in $A$, conditional on the input, is a measurable function with values in $[0,1]$. Integrating the discrepancies of its superlevel sets gives the same bound.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[>=Latex, node distance=10mm and 38mm,
+ box/.style={draw,rounded corners=1pt,align=center,text width=44mm,minimum height=13mm,font=\small}]
+\node[box] (source) {Arithmetic configuration\\$X_N$};
+\node[box,right=of source] (target) {Same-space target\\$Y_N$};
+\node[box,below=of source] (obs) {Arithmetic observation\\$\Phi_N(X_N)$};
+\node[box,below=of target] (tobs) {Target observation\\$\Phi_N(Y_N)$};
+\draw[->] (source)--node[above,font=\small]{arithmetic estimate}(target);
+\draw[->] (source)--node[left,font=\small]{$\Phi_N$}(obs);
+\draw[->] (target)--node[right,font=\small]{$\Phi_N$}(tobs);
+\draw[->] (obs)--node[below,font=\small]{same error bound}(tobs);
+\end{tikzpicture}
+\caption{Two tasks, one comparison. The target may be Poisson or a cluster law. Its dependence on $N$ remains after the lower arrow. Identifying a limiting observation requires a further argument.}\label{fig:route}
+\end{figure}
+
+For this comparison both configurations use the same spatial grid. A point on that grid distinguishes a nonempty grid configuration from a process with diffuse intensity. The two laws can still share an atom at the empty configuration. Continuous positions call for a separate weak limit. Unbounded moments likewise require estimates beyond~\eqref{eq:contraction}.
+
+The short titles \emph{Long runs}~\cite{PoulyLongRuns}, \emph{Arithmetic clusters}~\cite{PoulyArithmeticClusters}, \emph{Moving prime environments}~\cite{PoulyMovingPrimeEnvironments} and \emph{Records and scale flows}~\cite{PoulyLatticePoissonFlows} refer to the editions listed at the end. Unlabelled logarithms are natural.
+
+\noindent\textbf{A first route.} Section~\ref{sec:toy} gives the central calculation. Section~\ref{sec:arithmetic} explains the arithmetic. Readers interested in observations can go directly from the model to the strict records in Section~\ref{sec:records}. Section~\ref{sec:routes} locates the research proofs.
+
+\section{One germ, two possible occurrences}\label{sec:toy}
+\subsection{A common input that does not create dependence}
+Fix $a>0$ and $c\in\R$. Work on the additive circle $\T=\R/\Z$, with uniform probability measure $m$. Let $H$ have any distribution on $\T$, and independently choose $U_1,\ldots,U_k$ uniform and independent. For an integer $k\ge a+|c|$ set
+\begin{equation}\label{eq:toy-source}
+ \begin{gathered}
+ \Theta_i=U_i+H\pmod1,\qquad
+ J_k=\left(-\frac{a}{2k},\frac{a}{2k}\right)\pmod1,\\
+ A_i=\one_{\{\Theta_i\in J_k\}},\qquad
+ B_i=\one_{\{\Theta_i+c/k\in J_k\}}.
+ \end{gathered}
+\end{equation}
+The index $i$ labels a \emph{germ}, one input capable of producing one or several recorded points. A germ is active when it produces at least one point.
+
+For each fixed $H=h$, translation preserves uniform measure and acts separately on the $k$ inputs. The shifted variables therefore have joint conditional law $m^{\otimes k}$ for every $h$. Integrating over the law of $H$ shows that the whole array of pairs $(A_i,B_i)$ is independent of $H$.
+
+Within one pair, however, the same $\Theta_i$ is tested twice. Write
+\begin{equation}\label{eq:overlap}
+ b=(a-|c|)_+\qquad\text{where }t_+=\max(t,0).
+\end{equation}
+The two activation arcs are $J_k$ and $J_k-c/k$. Translate both arcs by $c/(2k)$. Their centres now lie at $\pm c/(2k)$, and each outer endpoint has absolute value at most $(a+|c|)/(2k)\le1/2$. The open arcs exclude the endpoints even at equality. Their intersection therefore has mass $b/k$. Consequently
+\begin{center}
+\begin{tabular}{c@{\qquad}ccc@{\qquad}c}
+\toprule
+Category $(A_i,B_i)$ & $(1,0)$ & $(0,1)$ & $(1,1)$ & $(0,0)$\\
+\midrule
+Probability & $(a-b)/k$ & $(a-b)/k$ & $b/k$ & $1-(2a-b)/k$\\
+\bottomrule
+\end{tabular}
+\end{center}
+At one site the three nonempty categories are mutually exclusive. Different sites are independent. The condition on $k$ matters. At $k=1$ and $a=c=3/5$, the same shift has representative $-2/5$. The table with that representative gives overlap $1/5$, while the unadjusted formula would give zero.
+
+To retain geometry, put
+\begin{equation}\label{eq:toy-space}
+ x_i=\frac14+\frac{i-1/2}{12k},\qquad
+ \calX_k=\sum_{i=1}^k\bigl(A_i\delta_{x_i}+B_i\delta_{2x_i}\bigr).
+\end{equation}
+Here $\delta_x$ denotes a unit point at $x$, with multiplicities counted when points are added. The two bands are $(1/4,1/3)$ and $(1/2,2/3)$. These positions are a convention of this model. The arithmetic source will enter in Section~\ref{sec:arithmetic}.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[>=Latex,x=1cm,y=1cm,font=\small]
+% Left: enlarged angular coordinates
+\node[anchor=west,font=\small\bfseries] at (0,2.15) {Activation, $a=1$, $c=1/2$};
+\draw[->] (0,0)--(6,0) node[below] {$k\Theta_i$};
+\draw[line width=2pt] (2,1.35)--(5,1.35);
+\draw[line width=2pt] (.5,.65)--(3.5,.65);
+\node[anchor=west] at (5.15,1.35) {$A$};
+\node[anchor=west] at (3.65,.65) {$B$};
+\fill[gray!22] (2,.25) rectangle (3.5,1.68);
+\draw[line width=2pt] (2,1.35)--(5,1.35);
+\draw[line width=2pt] (.5,.65)--(3.5,.65);
+\foreach \x/\lab in {.5/{-1},2/{-1/2},3.5/{0},5/{1/2}}{
+ \draw (\x,.07)--(\x,-.07) node[below] {$\lab$};}
+\node[align=center] at (2.75,-1.05) {Overlap length: $b=1/2$.};
+% Right: positions, no line connecting coordinate spaces
+\begin{scope}[xshift=7.6cm]
+\node[anchor=west,font=\small\bfseries] at (0,2.15) {Two spatial windows};
+\draw[->] (0,0)--(6.3,0) node[right] {$u$};
+\fill[gray!12] (1.5,-.12) rectangle (2,1.45);
+\fill[gray!12] (3,-.12) rectangle (4,1.45);
+\draw (0,.07)--(0,-.07) node[below] {$0$};
+\draw (6,.07)--(6,-.07) node[below] {$1$};
+\node at (1.75,1.73) {$W_A$};\node at (3.5,1.73) {$W_B$};
+\fill (1.75,0) circle(2pt);\fill (3.5,0) circle(2pt);
+\node[below=2pt] at (1.75,0) {$x_i$};\node[below=2pt] at (3.5,0) {$2x_i$};
+\draw (1.75,.15) to[out=65,in=115] node[above] {same germ} (3.5,.15);
+\node[align=center] at (2.85,-1.05) {One double hit, two distinct positions.};
+\end{scope}
+\end{tikzpicture}
+\caption{Angular overlap and spatial separation are different data. The left panel uses the enlarged angular coordinate. The right uses $W_A=(1/4,1/3)$ and $W_B=(1/2,2/3)$, with one pair from \eqref{eq:toy-space}.}\label{fig:toy}
+\end{figure}
+
+\FloatBarrier
+\subsection{The right Poisson object lives on categories}
+At each site $i$ introduce three independent Poisson variables of means $(a-b)/k,(a-b)/k,b/k$, independent across sites and of $H$. Each type-$10$ arrival produces $x_i$, each type-$01$ arrival produces $2x_i$, and each type-$11$ arrival produces both. Write $\calX_k^{\mathrm P}$ for their offspring configuration. A shared arrival creates dependence between two disjoint spatial bands.
+
+\begin{proposition}[Same-grid comparison]\label{prop:toy}
+For $a>0$, $c\in\R$ and every integer $k\ge a+|c|$, put
+$q=(2a-b)/k$ and $D=q(1-e^{-q})$. Then
+\begin{equation}\label{eq:toy-tv}
+ \tv\bigl(\Law(\calX_k),\Law(\calX_k^{\mathrm P})\bigr)
+ \le 1-(1-D)^k \le kD \le \frac{(2a-b)^2}{k}.
+\end{equation}
+The same bound holds jointly with $H$ and for any common measurable observation of $H$ and the category array.
+\end{proposition}
+\begin{proof}
+A site is active with probability $q\le1$ by the table. The total number of category arrivals at a site is Bernoulli$(q)$ in the source and Poisson$(q)$ in the target. For $0\le q\le 1$,
+\begin{equation}\label{eq:bernoulli}
+ \tv(\Bern(q),\Pois(q))=q-qe^{-q}=q(1-e^{-q})\le q^2.
+\end{equation}
+At zero we have $1-q\le e^{-q}$. At two or more the source has no mass. The event of one arrival therefore collects the entire positive excess.
+
+The same distance holds for the full three-coordinate vector. On each unit vector of source mass $u$ the target puts mass $ue^{-q}$. At the origin keep $1-q$, and on each unit vector keep $ue^{-q}$. These masses lie below both laws and sum to $1-q+qe^{-q}=1-D$. The event of exactly one arrival gives the matching lower bound.
+
+Take the product of these common masses over the $k$ sites and multiply by the law of $H$. The resulting measure lies below both joint laws and has mass $(1-D)^k$. Each law has residual mass $1-(1-D)^k$, so every event has discrepancy at most that amount. Apply~\eqref{eq:contraction} and $1-(1-D)^k\le kD$.
+\end{proof}
+
+The quadratic estimate belongs to the classical Poisson approximation of independent trials \cite[Proposition 1]{LeCam1960}. Novak gives the scalar identity~\eqref{eq:bernoulli} and the vector argument \cite[author version, (26) and (25$'$)]{Novak2019}. Roos traces the multivariate estimate to Franken \cite[author version, (1.5)]{Roos2017}. His variation norm is twice our distance. The product form above retains the common mass before applying the spatial observation. For the general marking and mapping operations see \cite[author version, Theorems 5.1 and 5.6]{LastPenrosePoissonProcess}.
+
+\subsection{Two Poisson marginals and a Hermite total}
+Write $Z_{A,k}=\sum_i A_i$, $Z_{B,k}=\sum_i B_i$. Summing the independent target categories over germs gives
+\begin{equation}\label{eq:bivariate}
+ (Z_A,Z_B)=(P_{10}+P_{11},\ P_{01}+P_{11}),
+ \quad
+ \begin{cases}
+ P_{10},P_{01}\sim\Pois(a-b),\\
+ P_{11}\sim\Pois(b),
+ \end{cases}
+\end{equation}
+with the three $P$'s independent. This is the classical common-component bivariate Poisson law \cite[Section on multivariate Poisson distributions]{Inouye2017}. The count vector is a measurable observation of the array and the target count law is independent of $k$. Equation~\eqref{eq:toy-tv} therefore gives convergence in total variation. Independence of the three Poisson variables gives
+\[
+ \E[s^{Z_A}t^{Z_B}]
+ =\exp\bigl((a-b)(s-1)+(a-b)(t-1)+b(st-1)\bigr).
+\]
+Each marginal is $\Pois(a)$, but $\Cov(Z_A,Z_B)=b$. For the total,
+\begin{equation}\label{eq:hermite}
+ Z_A+Z_B=S+2D,\qquad
+ S\sim\Pois(2a-2b),\quad D\sim\Pois(b),\quad S\perp D.
+\end{equation}
+This is the classical Hermite family \cite{KempKemp1965}. Its jump of size two corresponds to two distinct locations.
+
+The target has mean point count $2a$ and mean number of category arrivals $kq=2a-b$. The difference $b$ counts the expected extra descendants beyond the first in each arrival. Several arrivals can use the same site, so the mean number of \emph{occupied sites} is $k(1-e^{-q})<kq$. The probability of no points and the variance of the total follow from \eqref{eq:hermite}, giving
+\begin{equation}\label{eq:void}
+ \Pp(Z_A+Z_B=0)=e^{-(2a-b)},\qquad
+ \Var(Z_A+Z_B)=2a+2b.
+\end{equation}
+A Poisson variable of mean $2a$ has void probability $e^{-2a}$. For any fixed count law $Q$, the reverse triangle inequality bounds the change in distance to $Q$ by the distance from the finite total to its limit. Hence the distance to $Q$ converges. Testing the empty event in the limit gives
+\begin{equation}\label{eq:wrong-target}
+ \lim_{k\to\infty}\tv\bigl(\Law(Z_{A,k}+Z_{B,k}),\Pois(2a)\bigr)
+ \ge e^{-2a}(e^b-1).
+\end{equation}
+The gap is positive for $b>0$. This proof uses only a bounded event. We compute the unbounded moments separately.
+
+Independence between germs and the four-category table give
+\begin{align}\label{eq:finite-moments}
+ \Pp(Z_{A,k}+Z_{B,k}=0)&=\left(1-\frac{2a-b}{k}\right)^k,\notag\\
+ \Cov(Z_{A,k},Z_{B,k})&=b-\frac{a^2}{k},&
+ \Var(Z_{A,k}+Z_{B,k})&=2a+2b-\frac{4a^2}{k}.
+\end{align}
+At $a=1,c=1/2$ the two limiting means are one, the covariance is $1/2$ and the total has law $\Pois(1)+2\Pois(1/2)$ with independent summands. At $c=0$ every hit is double. At $|c|\ge a$ the overlap is zero and the target has independent Poisson counts on the grid. At one site the two indicators are mutually exclusive and have covariance $-a^2/k^2$. The two band totals have covariance $-a^2/k$.
+
+
+\paragraph{The deficit also gives an upper bound.}
+A Poisson target with the same point intensity would have independent $\Pois(a/k)$ counts at each of $x_i$ and $2x_i$. Starting from $\calX_k^{\mathrm P}$, keep only the first descendant of every type-$11$ arrival. The anchors now form independent Poisson counts of mean $a/k$ at $x_i$ and $(a-b)/k$ at $2x_i$. Fill the missing second-position intensity by independent $\Pois(b/k)$ counts.
+
+The resulting field has the desired independent Poisson counts. It agrees with the cluster field whenever there are no shared arrivals and no filling points. These two independent absence events each have probability $e^{-b}$. Writing $\mu_k=\frac ak\sum_i(\delta_{x_i}+\delta_{2x_i})$, we obtain
+\begin{equation}\label{eq:anchor}
+ \tv\bigl(\Law(\calX_k),\PPP(\mu_k)\bigr)
+ \le 1-(1-D)^k+1-e^{-2b}.
+\end{equation}
+Here $\PPP(\mu_k)$ allows multiplicity at each atom of $\mu_k$. The upper bound and \eqref{eq:wrong-target} express the role of the point-minus-arrival deficit $b$. The same construction occurs in \ClustersRef{Section 6.4} and \EnvironmentsRef{Theorem 3.3}.
+
+\subsection{A count forgets where the descendants went}
+Restricting \eqref{eq:toy-space} to the first band gives a Poisson limiting count of mean $a$. Observing both bands recovers their covariance $b$. A prefix-count path therefore retains dependence between disjoint spatial increments when $b>0$.
+
+Move every second descendant from $2x_i$ to $3x_i$, in $(3/4,1)$. Use tildes for the displaced configurations. Both family counts agree pointwise with the original counts, yet the spatial distances are
+\[
+\begin{aligned}
+ \tv(\Law(\calX_k),\Law(\widetilde{\calX}_k))&=1-(1-a/k)^k,\\
+ \tv(\Law(\calX_k^{\mathrm P}),\Law(\widetilde{\calX}_k^{\mathrm P}))&=1-e^{-a}.
+\end{aligned}
+\]
+Indeed, with the same category array the two outputs agree whenever the second family is empty. Conversely, testing for a point in $(1/2,2/3)$ detects every nonempty second family in the original configuration and has probability zero after displacement. The two bounds coincide. This argument works for any law of the array. Independence enters only in evaluating the two void probabilities.
+
+The raw displacement $c/k$ tends to zero for every fixed $c$, including shifts that give no overlap. The ratio of shift to target width controls the cluster law. Moving prime environments will bring back precisely this issue.
+
+\section{What the multiplicative source must supply}\label{sec:arithmetic}
+\subsection{Private coordinates and exact conditional forcing}\label{sec:private}
+The uniform translation in \eqref{eq:toy-source} has a binary counterpart used in \emph{Long runs}. Let $V$ be any finite-valued random variable and let $U$ be independent and uniform on $\F_2^r$. For any map $a$ into $\F_2^r$, set $Y=U+a(V)$. Given $V$, $Y$ is uniform. To impose $Y=w$, keep $V$ fixed and replace
+\[
+ U\quad\text{by}\quad U'=w-a(V).
+\]
+For each $v$ exactly one of the $2^r$ equally likely inputs produces $w$. Thus $\Pp(V=v,Y=w)=2^{-r}\Pp(V=v)$. The conditional law of $V$ is unchanged, and $(V,U')$ has the law of $(V,U)$ conditional on $Y=w$. The equality transfers to every function of the pair. The same proof works for a countable environment and a uniform variable on any finite additive group.
+
+For \eqref{eq:model}, write $f(p)=(-1)^{X_p}$ with fair bits $X_p$. The bit encoding $f(n)$ is a linear expression in the prime bits, modulo two. If each integer in a selected support has a prime of odd valuation dividing no other integer in that support, these bits are private coordinates. Keeping all other bits fixed, one can prescribe the values by fixing the private bits, just as above. The exact conditional law is constructed in the companion to \emph{Long runs} \LongRunsRef{technical companion, Proposition F.7}.
+
+The qualification \enquote{in that support} matters. A private prime can divide an integer in another window, which may therefore change upon forcing. The construction selects the largest prime of odd valuation. An even power of a larger prime has no effect on a sign. Only changes at the selected primes enter this directed comparison.
+
+We must therefore count supports without private coordinates and, on the remaining supports, the occurrences affected by forcing. Reciprocal estimates for the selected primes control the latter population. The weighted estimate below controls the joint occurrences within it. The classical asymptotic of Erd\H{o}s, Ivi\'c and Pomerance \cite{ErdosIvicPomerance1986} concerns the ordinary largest prime factor. The companion to \emph{Long runs} gives a direct argument for the selected prime and a reduction by square parts \LongRunsRef{technical companion, Proposition F.5}.
+
+\subsection{Why relations have to be counted with their weights}\label{sec:relations}
+A left-maximal run imposes $L$ affine binary constraints, one inequality across its left endpoint and $L-1$ equalities inside it. For two disjoint windows, stack these constraints into $AX=b$. If $A$ has $2L$ rows and relation dimension $\rho=\dim\ker A^{\mathsf T}$, elementary linear algebra gives
+\begin{equation}\label{eq:rank}
+ \Pp(AX=b)=2^{-2L}\eta\,2^\rho,
+ \qquad
+ \bigl|\Pp(AX=b)-2^{-2L}\bigr|
+ \le 2^{-2L}(2^\rho-1),
+\end{equation}
+where $\eta$ is one or zero according as the system is compatible or incompatible. Indeed, a compatible system has $\rank A=2L-\rho$ independent conditions. Incompatibility requires a nonzero relation, so the second inequality also holds when $\eta=0$.
+
+The relations have arithmetic content. Write each run through the $L$ products of consecutive values. Multiplying selected constraints cancels the values that occur twice and leaves an even number of values in each window. A homogeneous relation occurs when the product of their combined integer arguments is a square. Compatibility with the prescribed signs is the separate factor $\eta$ in \eqref{eq:rank} \LongRunsRef{Lemmas 2.1--2.2}.
+
+For the windows $x=100,y=67,L=3$ in \emph{Long runs}, the pairs $(99,66)$ and $(102,68)$ have ratio $3:2$, and
+\[
+ 99\cdot102\cdot66\cdot68=(99\cdot68)(102\cdot66)=6732^2.
+\]
+Only seven prime bits affect the tests, those at $2,3,11,17,23,67,101$. In particular the factor $5^2$ of 100 drops out. Of the 128 assignments, each test accepts 16 and both accept four. Thus the individual systems have rank three and the compatible stack has rank five. The joint probability $1/32$ is twice the product of the two marginal probabilities \LongRunsRef{Section 3.1}.
+
+A pair of relation dimension $\rho$ carries $2^\rho-1$ nonzero relations. At the critical scale, \emph{Long runs} proves that, for each fixed $C_0>0$ and $\varepsilon>0$, uniformly when $|L-\log_2N|\le C_0$,
+\begin{equation}\label{eq:profile}
+ \sum_{\substack{x,y\in[N,2N)\cap\Z\\|x-y|>L}}
+ (2^{\rho_L(x,y)}-1)
+ \ll_{C_0,\varepsilon}N^{5/3+\varepsilon}.
+\end{equation}
+The probabilities in \eqref{eq:rank} carry the factor $2^{-2L}\asymp N^{-2}$, so these relations contribute $O_{C_0,\varepsilon}(N^{-1/3+\varepsilon})$. Marginal defects, local overlaps and shared-prime costs are handled separately in that article. Its theorem also gives the macroscopic, varying-length profile needed beyond this critical example \LongRunsRef{Theorem 3.1}. The growing-prefix comparison requires that further estimate.
+
+\paragraph{Where the gain comes from.}
+A sum of relation weights can be small because few pairs occur or because each relation space has small dimension. The proof first separates exact rational identities. It encodes the remaining relations by components linked by large primes. Small dimensions allow many pairs. Large dimensions force more rigid configurations, counted using bounded components, defects or a Runge exclusion.
+
+The last case shows why a plausible bound can still be too weak. Restrict the larger start to $[X,2X)$ and write $B=L+1\asymp\log X$. A single small odd kernel can occur in a set of size $X^{3/4+o(1)}$. The useful saving comes from counting windows in which relations force \emph{several} candidates. The kernel $K_B(n)$ is the squarefree part formed by the primes above $B$ whose valuations in $n$ are odd. Set
+\[
+ K_B(n)=\prod_{\substack{p>B\\v_p(n)\ \mathrm{odd}}}p,
+ \qquad
+ A_T(x)=\#\{-1\le i<L:K_B(x+i)\le T\}.
+\]
+For $T\ll(XB)^{1/2}$, the shifted energy estimate is
+\begin{equation}\label{eq:energy}
+ \sum_{X\le x<2X}\binom{A_T(x)}2
+ \ll_\varepsilon X^{2/3+\varepsilon}B^2.
+\end{equation}
+A window containing two candidates contributes at least one, so this bounds the number of such windows. A separate Pell argument bounds the possible partners of a fixed start by $X^{o(1)}$. Where only one small kernel is forced, the relation weight is lower and the larger container is affordable. This is the division in \emph{Long runs}, Lemmas 3.20--3.22 and Proposition 3.23 \LongRunsRef{Section 3.5}. For the nonsquare Pell coefficient at polynomial heights see \cite[author version, Lemma 4]{CillerueloGaraev2011}. In this application each count must still be multiplied by the correct relation weight. No optimality of the exponent $5/3$ is asserted.
+
+\subsection{A representative arithmetic conclusion, and its boundary}
+Return to the run indicator
+\[
+ J_{x,L}=\one_{\{f(x-1)=-f(x),\ f(x)=\cdots=f(x+L-1)\}}.
+\]
+On a start let $\ell_x$ be its full rightward length and set
+$K_{x,e}^{\sigma}=\one_{\{J_{x,L}=1,\ \ell_x=L+e,\ f(x)=\sigma\}}$ for $e\ge0$ and $\sigma=\pm1$. Only the start is restricted to the block below. The full run may continue beyond it.
+
+\begin{corpusresult}[\emph{Long runs}, Theorem 1.1]
+For \eqref{eq:model}, fix $C_0>0$. Uniformly over integer lengths $|L-\log_2N|\le C_0$, the array on $x\in[N,2N)\cap\Z$, $e\in\N_0$, $\sigma=\pm1$ satisfies
+\begin{equation}\label{eq:critical}
+ \tv\left(\Law((K_{x,e}^{\sigma})_{x,e,\sigma}),
+ \bigotimes_{x,e,\sigma}\Pois(2^{-L-e-2})\right)\longrightarrow0.
+\end{equation}
+In particular $\sum_xJ_{x,L}$ is close in total variation to $\Pois(N2^{-L})$ with its exact, possibly nonconvergent parameter.
+\end{corpusresult}
+The cited theorem bounds the error by $\exp[-(1/\sqrt2+o_{C_0}(1))\sqrt{\log N\log\log N}]$. The factor $2^{-e-2}$ separates into a geometric excess probability $2^{-e-1}$ and a fair sign. The comparison retains the actual arithmetic signs. Continuous spatial limits follow weakly after normalizing $x$ by $N$ and choosing a subsequence on which the intensity converges \LongRunsRef{Theorem 1.1}.
+
+The left boundary is a different source. Since $f(1)=1$,
+\begin{equation}\label{eq:boundary}
+ \begin{gathered}
+ \{f(1)=\cdots=f(L)\}
+ =\{f(p)=1\text{ for every prime }p\le L\},\\
+ \Pp(f(1)=\cdots=f(L))=2^{-\pi(L)}.
+ \end{gathered}
+\end{equation}
+Here $\pi(L)$ counts primes at most $L$. The initial block contains those primes, and all its integers factor over them. The much harder assertion is that this single event and the bulk account for all long runs at the required precision. If $R_M$ is the longest run fully visible in $[1,M]$, $L\to\infty$, $L=O(\log M)$, and $M2^{-L}\to0$, \emph{Long runs} proves
+\begin{equation}\label{eq:boundary-bulk}
+ \Pp(R_M\ge L)=2^{-\pi(L)}+M2^{-L}
+      +o\bigl(2^{-\pi(L)}+M2^{-L}\bigr).
+\end{equation}
+A mere $o(1)$ error would say little about these vanishing probabilities. The boundary localization and relative bulk theorem quantify both sources in \eqref{eq:boundary-bulk} \LongRunsRef{Theorem 1.2, Section 7.5 and technical companion, Appendix E}.
+
+\subsection{A sparse prime source can retain a macroscopic intensity}\label{sec:density}
+Change now to circle-valued multiplicative functions $F$, identifying $\T$ with the unit complex numbers by $u\mapsto e^{2\pi iu}$. Its uniform probability is Haar measure. Suppose the prime values are independent with densities $g_p$ relative to uniform probability $m$, and
+\[
+ g_p\ge0,\qquad\int g_p\,dm=1,\qquad
+ \sup_p\int g_p^2\,dm\le K_2<\infty.
+\]
+Products can smooth these densities. A prime site has only one input, so its rare-event probability $q_p=\int_{J_{N,p}}g_p\,dm$ may differ substantially from the uniform mass $a_p=m(J_{N,p})$.
+
+\begin{corpusresult}[\emph{Arithmetic clusters}, Theorem 3.1]
+Fix $C_0\ge1$, $A>0$ and $K_2$. Let $S_N\subset\{2,\ldots,\lfloor C_0N\rfloor\}$ be any deterministic mask, with deterministic Borel targets $J_{N,n}$ of masses $a_n\le A/N$. For
+\[
+ \Xi_N=\sum_{n\in S_N}\one_{\{F(n)\in J_{N,n}\}}\delta_{(n,F(n))},
+\]
+the Poisson target has intensity
+\begin{equation}\label{eq:corrected-intensity}
+ \mu_N=
+ \sum_{\substack{n\in S_N\\n\ \mathrm{composite}}}\delta_n\otimes\one_{J_{N,n}}m
+ +\sum_{\substack{p\in S_N\\p\ \mathrm{prime}}}\delta_p\otimes\one_{J_{N,p}}g_pm.
+\end{equation}
+For some $\kappa=\kappa(K_2)>0$, with $Y=(\log N)^4$ and $\mathcal F_Y=\sigma(F(p):p\le Y)$,
+\[
+ \E\,\tv\bigl(\Law(\Xi_N\mid\mathcal F_Y),\PPP(\mu_N)\bigr)
+ \ll_{C_0,A,K_2}(\log N)^{-\kappa}.
+\]
+There is no boundedness assumption on the total prime-site intensity.
+\end{corpusresult}
+Here $\PPP(\mu)$ means a Poisson point measure with intensity $\mu$. Disjoint sets have independent Poisson counts with means prescribed by $\mu$. Thus the count parameter in this theorem is
+\begin{equation}\label{eq:lambda-correction}
+ \lambda_N=\sum_{n\in S_N}a_n-\sum_{p\in S_N}a_p+\sum_{p\in S_N}q_p,
+\end{equation}
+where the last two sums run only over primes. To obtain the count comparison, project the field onto its mass and average over the conditioning field. The exponent in the display can be taken to be half the positive number $\beta_2(1/2)$ defined in \ClustersRef{Theorem 3.1}.
+
+A useful example takes the same density $g(u)=\log(1/(2|u|))$ at every prime, in angular turns $0<|u|<1/2$. Substitution $t=2|u|$ gives $\int g\,dm=1$ and $\int g^2\,dm=2$. For a centred arc of mass $a$,
+\[
+ q(a)=2\int_0^{a/2}\log\frac1{2u}\,du
+     =a\bigl(1+\log(1/a)\bigr).
+\]
+Take $a=\tau/N$ with fixed $\tau>0$. Write $P_N$ for the number of primes in $[N,2N)$. By the prime number theorem $P_N\sim N/\log N$, so
+\[
+ P_Nq(\tau/N)\longrightarrow\tau,\qquad
+ (N-P_N)\tau/N\longrightarrow\tau .
+\]
+Thus $\lambda_N\to2\tau$ even though $P_N/N\to0$. For $s,t\ge0$, adding an independent Poisson variable of mean $|s-t|$ to the smaller mean gives
+$\tv(\Pois(s),\Pois(t))\le 1-e^{-|s-t|}\le |s-t|$.
+The count comparison now gives the limit $\Pois(2\tau)$ \ClustersRef{Sections 1.1 and 3.6}. Discarding the primes would have lost half the limiting intensity.
+
+The proof controls pairs of sites. Two disjoint groups of prime coordinates of rank two supply independent $L^2$ densities on $\T^2$. Cauchy--Schwarz bounds their convolution by the product of their $L^2$ norms. Under the retained-site hypotheses, the failure of two such disjoint bases is classified by ratios $n/m=p^r$. Those exceptional pairs are fewer and admit a weaker estimate. This is the arithmetic step in the marked Chen--Stein comparison \cite{ArratiaGoldsteinGordon1990}. See \ClustersRef{Section 2.7 and Lemmas 3.2--3.3}.
+
+\subsection{When the dependence belongs in the target}\label{sec:environment}
+Fix instead a finite set of exceptional primes $\calE$ and their phases $\xi_p$. Let the remaining prime values be independent and uniform. Every integer has a unique decomposition
+\begin{equation}\label{eq:core}
+ n=sd,\qquad s\in\calD:=\{s\ge1:p\mid s\Rightarrow p\in\calE\},
+ \quad (d,\prod_{p\in\calE}p)=1,
+ \qquad F(sd)=\chi_\xi(s)F(d),
+\end{equation}
+where $\chi_\xi(s)=\prod_{p\in\calE}\xi_p^{v_p(s)}$. Assign every power of an exceptional prime to $s$. This determines both factors uniquely, and the regular core $d$ can still contain prime powers. For a shrinking target $J_N$, a phase $u$ activates all descendants satisfying $\chi_\xi(s)u\in J_N$ and $sd\le N$. The comparison kernel assigns independent Poisson germs to the regular cores with all their activated descendants. The original $F(d)$ can still share regular prime factors.
+
+When $d=1$, the environment determines the entire occurrence. The corrected count removes those points exactly. For example, with $\calE=\{2\}$ and $\xi_2=1$, every power of two up to $N$ hits an arc about one. This subtraction removes the realized environment-only configuration.
+
+For fixed $\calE$, fixed $\xi$, a common arc of mass $\tau/N$ about one and fixed $\tau>0$, \emph{Arithmetic clusters} proves that the corrected count has a compound-Poisson limit. It is Poisson of mean $\tau$ exactly when
+\[
+ L_\xi:=\{v\in\Z^{\calE}:\xi^v=1\}=\{0\}.
+\]
+Ordering the multipliers in each equal-phase class gives the jump intensities \ClustersRef{Theorems 4.1 and 5.1}. This classification fixes the phases, although the uniform kernel comparison already allows them to vary with $N$.
+
+\emph{Moving prime environments} classifies limits for arbitrary $\xi_N$ with fixed $\calE$. Write $W_N$ for the count on $2\le n\le N$, $n\notin\calD$, with independent uniform regular prime values, and retain the same centred arc of mass $\tau/N$. Write $\xi_N^v=\prod_{p\in\calE}\xi_{N,p}^{v_p}$. For each nonzero $v\in\Z^{\calE}$ define
+\begin{equation}\label{eq:channels}
+ \begin{gathered}
+ A(v)=\prod_{p\in\calE}p^{(v_p)_+},\qquad
+ B(v)=\prod_{p\in\calE}p^{(-v_p)_+},\qquad
+ H(v)=\max(A(v),B(v)),\\
+ \beta_N(v)=\bigl(\tau-N\|\xi_N^v\|_{\T}\bigr)_+.
+ \end{gathered}
+\end{equation}
+The circular distance is in turns. The analogue of the toy overlap $b$ is now an entire array $\beta_N(v)$. The reciprocal height weights $1/H(v)$ come from counting the admissible cores for each channel, and their sum is finite. The precise criterion is
+\begin{equation}\label{eq:me-criterion}
+ \begin{aligned}
+ \tv(\Law(W_N),\Pois(\tau))\to0
+ &\quad\Longleftrightarrow\quad
+ \sum_{v\ne0}\frac{\beta_N(v)}{H(v)}\to0\\
+ &\quad\Longleftrightarrow\quad
+ \liminf_{N\to\infty}N\|\xi_N^v\|_{\T}\ge\tau
+ \quad\text{for every fixed }v\ne0.
+ \end{aligned}
+\end{equation}
+The stochastic equivalence is \EnvironmentsRef{Theorem 3.1}. For the deterministic step, observe that
+\[
+ H(v)\ge\sqrt{A(v)B(v)}=\prod_{p\in\calE}p^{|v_p|/2}.
+\]
+Thus $1/H(v)$ is bounded by a product of summable two-sided geometric sequences. Since $0\le\beta_N(v)\le\tau$, convergence at each fixed nonzero $v$ gives convergence of the series by domination. Conversely the full nonnegative sum bounds every single term. Finally $\beta_N(v)\to0$ means that the enlarged displacement eventually exceeds each level strictly below $\tau$.
+
+Along suitable subsequences, the vectors with finite limiting enlarged displacement form an integer subgroup $L$. The limiting displacement is an additive map $h:L\to\R$. These effective profiles describe the marked cluster limits \EnvironmentsRef{Proposition 5.2 and Theorem 5.4}. Their ratios $A(v)/B(v)$ carry spatial information, just as replacing $2x_i$ by $3x_i$ did in Section~\ref{sec:toy}.
+
+\section{Reading more than a count}\label{sec:observation}
+\subsection{Spatial restriction and marks}
+In the circle experiment the first band has a Poisson limiting count. The union of the two bands can also see shared descendants. \emph{Moving prime environments} makes this interaction exact. In a deterministic effective profile $(L,h)$ with interval target of length $\tau$, an interior spatial window $(r,s)$, $0<r<s\le1$, sees a nontrivial pair channel only if
+\begin{equation}\label{eq:window}
+ \left|\log\frac{A(v)}{B(v)}\right|<\log\frac sr,
+ \qquad |h(v)|<\tau,
+ \qquad v\in L\setminus\{0\}.
+\end{equation}
+Indeed, both descendants fit precisely if $(r/A(v),s/A(v))$ and $(r/B(v),s/B(v))$ intersect. Comparing their endpoints gives the strict logarithmic inequality. The other inequality ensures positive angular overlap. The restricted limit is Poisson exactly when no such channel exists \EnvironmentsRef{Theorems 10.1--10.2}. A narrower observation can therefore hide a cluster present on the whole prefix.
+
+More information can also identify more of the law. For deterministic interval profiles, that article recovers the whole unmarked spatial law from its complete spatial covariance measure, by subtracting the known single-point diagonal, separating primitive multiplicative rays and reconstructing finite interval activations. The data consist of a whole measure in a specified family. For a known bounded Borel target, the corresponding theorem uses \emph{both} positions and enlarged angular marks, which reveal signed shifts. Arbitrary mixtures of profiles are not identified by averaging those covariance data \EnvironmentsRef{Theorems 8.4 and 12.2 and Section 11}. These restrictions explain why the toy's two scalar marginal laws cannot provide a spatial reconstruction.
+
+\subsection{A record needs an order and a recognition rule}\label{sec:records}
+A configuration of long runs carries a start, a full length and a sign. Consider the successive run lengths and signs used in the introduction to \emph{Records and scale flows}:
+\[
+ 4^+,\quad2^-,\quad7^+,\quad7^-,\quad11^+.
+\]
+The strict records are $4,7,11$. The first holder keeps the tie at seven. Adding independent continuous fractional parts to the two sevens can reverse their order, thereby changing the record observable \RecordsRef{Section 1.1}.
+
+Recognition adds another distinction. Let a run start at integer $a_i$, have full length $q_i$, and face a historical maximum $H_{i-1}$. At physical prefix $m$ its visible contribution is
+\[
+ \bigl(\min(q_i,m-a_i+1)\bigr)_+.
+\]
+If $q_i>H_{i-1}$, the episode is recognized as a strict record at $m=a_i+H_{i-1}$. In this list, a length-$11$ run following a maximum $7$ is recognized at its eighth symbol. It gives one record episode, although its visible length raises the maximum through $8,9,10,11$.
+
+Counting episodes therefore groups increases of a censored maximum. Several unit increases can converge to a single larger jump in the scalar $M_1$ topology through completed jump graphs. A $J_1$ time change would have to match the intermediate values as well. The first-holder sign follows episode order and admits a separate scalar $J_1$ conclusion \RecordsRef{Section 4, especially Theorem 4.5}.
+
+\subsection{Two clocks and one explicit arithmetic regime}\label{sec:clocks}
+On an interval of physical prefixes from $m_0$ to $n$, write $m=m_0 2^v$ and $T=\log_2(n/m_0)$. Each doubling occupies one unit of the logarithmic clock. For $T\ge1$ the final doubling has logarithmic fraction $1/T$ and physical fraction $(n/2)/(n-m_0)$, which tends to $1/2$ when $m_0/n\to0$. Thus averaging a holder's sign in the two clocks need not have the same concentration behaviour. If $Z(v)$ is that sign, the continuous-clock expressions are
+\[
+ \frac1T\int_0^T Z(v)\,dv,
+ \qquad
+ \frac{\log2}{2^T-1}\int_0^T 2^v Z(v)\,dv.
+\]
+The second identity is simply the change of variable $m=m_02^v$ in a physical average. Its weight concentrates near the endpoint instead of giving equal weight to all doublings.
+
+To locate a genuine process theorem without introducing every cutoff parameter, here is an unconditional specialization of \emph{Records and scale flows}. In the binary model \eqref{eq:model}, put, for large $M$,
+\begin{equation}\label{eq:history-regime}
+ \begin{gathered}
+ w_M=\sqrt{\log M\log\log M},\qquad
+ L_M=\lfloor\log_2M\rfloor-\left\lfloor\frac{w_M}{4\log2}\right\rfloor,\\
+ n=M-L_M,\qquad m_0=\lfloor ne^{-w_M/8}\rfloor,
+ \qquad T=\log_2(n/m_0).
+ \end{gathered}
+\end{equation}
+Observe the prefixes $\lfloor m_02^{Tt}\rfloor+1$, $0\le t\le1$. Let $N_M^{\rm rec}(Tt)$ count the strict global record episodes recognized after the initial prefix and by this prefix. At $m_0+1$ retain the historical maximum and reset the counter to zero. Then \RecordsRef{Theorem 2.4} gives
+\begin{equation}\label{eq:brownian-count}
+ \left(\frac{N_M^{\rm rec}(Tt)-Tt/2}{\sqrt T}\right)_{0\le t\le1}
+ \ \Longrightarrow\ \left(\tfrac12 B(t)\right)_{0\le t\le1}
+ \quad\text{in }D([0,1]),\ J_1,
+\end{equation}
+where $B$ is standard Brownian motion. There are about $T/2$ recognized record episodes over the whole observation window, with fluctuations of order $\sqrt T$ and Brownian coefficient $1/2$. The source theorem also gives the joint signed imbalance and logarithmic leadership limit. Equation~\eqref{eq:brownian-count} is only its count projection.
+
+\paragraph{Checking the parameters.}
+Let $H=\log M$ and abbreviate $w=w_M$. Since $w=o(H)$, the subtracted number of levels is $o(H)$ and $n/M\to1$. The floor errors in $L_M\log 2$ give
+\[
+ |\log\Lambda-w/4|\le2,\qquad \Lambda=n2^{-L_M},
+\]
+for all sufficiently large $M$. The quantity $ne^{-w/8}$ tends to infinity, so its floor lies between half that value and the value itself. Consequently
+\[
+ w/8\le T\log 2\le w/8+1,\qquad
+ \bigl|\log(\Lambda2^{-T})-w/8\bigr|\le3 .
+\]
+In particular $T\sim w/(8\log2)$ and $\Lambda2^{-T}\to\infty$.
+
+The hard scale satisfies $V_M\sim w/\sqrt2$ \LongRunsRef{Proposition 4.2}. Write $\nu_M=H/V_M$. Only $w/2\le V_M\le w$ is needed here. For any fixed $c>0$, eventually $\log H\ge16c$, whence $c\nu_M\le w/8$. Thus $\Lambda\ge1$ and $\log\Lambda\le V_M-c\nu_M$. The conditioning event is the whole space and its information cost is zero.
+
+Choose $J=\lceil T(1+T)^2H\rceil$ and $h=T/J$. For large $M$, $1\le T\le w\le H$ and $m_0\ge H^5$. The ceiling gives $Th\le1/H$ and $h^{-1}\le(1+T)^2H+1/T\le5H^3$, so $m_0h\to\infty$. Moreover $T\le2V_M$ and
+\[
+ \frac{\log(2+T+h^{-1})}{\nu_M}
+ \le 5\,\frac{w\log H}{H}
+ =5\sqrt{\frac{(\log H)^3}{H}}\longrightarrow0.
+\]
+These estimates check (2.1), (2.4), (2.7), (2.11) and (2.12) in \emph{Records and scale flows}. The full signed comparison comes from \LongRunsRef{Theorem 7.7}. The count projection in \eqref{eq:brownian-count} uses \RecordsRef{Theorems 2.3--2.4}.
+
+\paragraph{Returning to the two clocks.}
+The same joint history theorem gives convergence in probability of the logarithmic positive leadership fraction to $1/2$. Along a subsequence with $\log_2n-\lfloor\log_2n\rfloor\to\theta$, physical occupation on the terminal prefix has a nondegenerate limit \RecordsRef{Theorem 6.1}. That observation changes both the weight and the interval. Its law and its separation from the Brownian history use the terminal field of \RecordsRef{Section 5}.
+
+\clearpage
+\section{A short concordance and a choice of route}\label{sec:routes}
+\subsection{Translate the object before translating the letter}\label{sec:concordance}
+Each entry concerns an object already used above. The theorem numbers refer to the editions listed in the bibliography.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{30mm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Object & Translation in the source articles\\
+\midrule
+A run start & In \cite{PoulyLongRuns}, $J_{x,L}$ starts at $x$ and uses $x-1$. An absolute word $I_{x,w}$ starts at $x-1$. The run label in \cite{PoulyLatticePoissonFlows} is $j=x-1$.\\
+\addlinespace
+Site and position & The dyadic limit in \cite{PoulyLongRuns} uses $x/N$. The history in \cite{PoulyLatticePoissonFlows} uses $j/n$, $n=M-L$. The source theorem in \cite{PoulyArithmeticClusters} keeps integer sites. In \cite{PoulyMovingPrimeEnvironments}, site $sd$ has position $sd/N=sx$, where $x=d/N$ is the core coordinate. The multiplier moves the site away from the core when $s>1$.\\
+\addlinespace
+Hit probability & $2^{-L}$ is the run-start reference. The value $2^{-L-e-2}$ is the exact signed-type target mean. \emph{Arithmetic clusters} separates nominal mass $a_n$ from true prime probability $q_p$. Corrected sites in \cite{PoulyMovingPrimeEnvironments} have probability $\tau/N$.\\
+\addlinespace
+Point intensity & The dyadic target in \cite{PoulyLongRuns} has mean $N2^{-L}$. The common prefix target of \cite{PoulyLongRuns,PoulyLatticePoissonFlows} has $\Lambda=(M-L)2^{-L}$. The corrected intensity from \cite{PoulyArithmeticClusters} is given in equation~\eqref{eq:lambda-correction} of the present article. In \cite{PoulyMovingPrimeEnvironments}, $m_N=\tau(1-B_{\calE}(N)/N)$, with $B_{\calE}(N)=|\calD\cap[1,N]|$.\\
+\addlinespace
+Germ intensity & The circle model has mean arrival count $2a-b$. In \cite{PoulyMovingPrimeEnvironments}, $\Lambda_N$ is the mean number of active arrivals and $D_N=m_N-\Lambda_N$ counts expected extra descendants. In \cite{PoulyLatticePoissonFlows}, $\Lambda$ denotes a point intensity.\\
+\addlinespace
+Marks and clocks & \emph{Long runs} and \emph{Records and scale flows} retain full excess and actual sign. The latter distinguishes physical prefix, logarithmic time and excess threshold. Arithmetic clusters \cite{PoulyArithmeticClusters} keeps phases or descendant configurations. Moving prime environments \cite{PoulyMovingPrimeEnvironments} keeps positions and angles enlarged by $N$.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+For the source conventions, see \LongRunsRef{Sections 1.1 and 7.3--7.4}, \RecordsRef{Sections 2.1--2.4}, \ClustersRef{Sections 1.1--1.2} and \EnvironmentsRef{Section 2}.
+
+\paragraph{Quantifiers travel with the object.}
+The critical law \eqref{eq:critical} has bounded positive intensity. The full-prefix comparison and long histories use diverging intensity. The rare boundary result needs relative precision at vanishing intensity. \emph{Arithmetic clusters} averages conditional TV distances. The event-conditioned results of \emph{Long runs} prescribe an information budget and a prime sigma-field. In \emph{Moving prime environments}, phases may move while the exceptional prime set stays fixed.
+
+The empirical count theorem in \emph{Long runs} fixes almost every complete realization for each fixed parameter pair and its prescribed dyadic scales \LongRunsRef{Corollary 7.8a}. This quantifier leaves the particular Liouville function outside the conclusion. For the entire local vector after fixing the function, Remark 7.8b gives a support obstruction to the product-Poisson approximation.
+
+\clearpage
+\subsection{Where to enter a proof}
+Each link opens the Zenodo edition of the cited work. Printed page numbers locate the results. The technical companions to \emph{Long runs} and \emph{Records and scale flows} contain parts of the proofs.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{43mm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Question & Entry and proof location\\
+\midrule
+Why Poisson for logarithmic binary runs? & \emph{Long runs}~\cite{PoulyLongRuns} gives the field law in \CorpusLink{22872154}{p.~3}{Theorem 1.1}. Section 2 treats affine events. \CorpusLink{22872154}{p.~13}{Theorem 3.1} and Section 3.5 give the weighted profile and energy bounds used in Sections 4--5.\\
+\addlinespace
+How can one forced word control the field? & \emph{Long runs}~\cite{PoulyLongRuns}, \CorpusLink{22872154}{p.~53}{Theorem 7.7}. Companion F.4 gives the conditional law in \CorpusLink{22872154}{p.~33}{Proposition F.7}. Section F.5 estimates its cost.\\
+\addlinespace
+What changes at the boundary or for a fixed realization? & \emph{Long runs}~\cite{PoulyLongRuns}, \CorpusLink{22872154}{p.~4}{Theorem 1.2}, Section 7.5 and companion E treat the boundary. See \CorpusLink{22872154}{p.~56}{Corollary 7.8a} and Remark 7.8b for empirical counts and the local obstruction.\\
+\addlinespace
+Which sources and relations must be retained? & \emph{Arithmetic clusters}~\cite{PoulyArithmeticClusters}, \CorpusLink{22877400}{p.~12}{Theorem 3.1} and Section 3.3 treat the intensity correction and joint smoothing. \CorpusLink{22877400}{p.~19}{Theorem 4.1} and \CorpusLink{22877400}{p.~22}{Theorem 5.1} give the kernel and the fixed-phase limit.\\
+\addlinespace
+What survives moving phases or restriction? & \emph{Moving prime environments}~\cite{PoulyMovingPrimeEnvironments} gives the criterion in \CorpusLink{22878806}{p.~12}{Theorem 3.1}. See Proposition 5.2 and \CorpusLink{22878806}{p.~20}{Theorem 5.4} for profiles, \CorpusLink{22878806}{pp.~28--30}{Theorems 8.2--8.4} for reconstruction, and Sections 10 and 12 for windows and marks.\\
+\addlinespace
+How does a field produce a history? & \emph{Records and scale flows}~\cite{PoulyLatticePoissonFlows} starts from the comparison in \CorpusLink{22876520}{p.~7}{Section 2}. Sections 3--4 and \CorpusLink{22876520}{p.~6}{companion B} treat records and recognition. Sections 5--6 give the joint history and endpoint law and the occupation results.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+For prescribed-word dictionaries, \emph{Long runs} distinguishes uniform and typical quantifiers in Theorems 5.1 and 5.3. The long-pattern branch of \emph{Arithmetic clusters}, Sections 8--9, reweights and caps those source populations. The spatial Gaussian hierarchy of \emph{Records and scale flows}, Section 7.6 and companion F, has separate tail and joint-limit arguments. The finite-colour bridge identifies a target. Arithmetic record theorems for other alphabets would need their own source comparison.
+
+\emph{Long runs} supplies the binary input to \emph{Records and scale flows}. \emph{Arithmetic clusters} proves its source and environment theorems locally. \emph{Moving prime environments} proves the Haar comparison directly and uses \emph{Arithmetic clusters} as the antecedent for kernels and fixed environments.
+
+\paragraph{What remains after the calculation.}
+The void exponent $3/2$ at the start of this article counts the arrivals that can reach either window. Moving the second family leaves that exponent unchanged. A test of the vacated window still detects the move with limiting probability $1-e^{-1}$. These two empty-set tests illustrate how the choice of observation determines which part of the dependence a comparison must retain.
+
+\clearpage
+\section*{Proofs, sources and assistance}
+\addcontentsline{toc}{section}{Proofs, sources and assistance}
+This text revises the \href{https://doi.org/10.5281/zenodo.22880994}{published exposition}. The
+\href{https://github.com/Vulkin-prog/rare-events-overview-lean/tree/519a84fca45a938f962e379f92ce39888092dec9}{Lean 4 development}
+at revision \texttt{519a84fca45a} uses Lean \texttt{v4.37.0-rc2} and Mathlib \texttt{0c200c9b54fe}.
+It proves Proposition~\ref{prop:toy} and the count and spatial calculations of Section~\ref{sec:toy}.
+The \href{https://github.com/Vulkin-prog/rare-events-overview-lean/blob/519a84fca45a938f962e379f92ce39888092dec9/docs/coverage.md}{statement map}
+also identifies the elementary arithmetic examples and the deterministic parameter checks. The research theorems quoted from the four articles remain external. The repository includes the exact statements, proofs, source locators and finite diagnostics.
+
+Brice Pouly directed the work. GPT-6 Astra (OpenAI) assisted with the original exposition, elementary calculations, source checks, diagnostics and files. OpenAI Codex (GPT-6) assisted with the Lean proofs, revisions, literature search, critical review and preparation of the files. The author is responsible for the submitted text. The formal checks apply to the stated Lean propositions. The AI-assisted review is separate from independent human peer review.
+
+\begingroup\footnotesize
+\newcommand{\recorddoi}[1]{\mbox{\href{https://doi.org/#1}{\nolinkurl{#1}}}}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt}
+
+\bibitem{ArratiaGoldsteinGordon1990}
+R. Arratia, L. Goldstein and L. Gordon.
+Poisson approximation and the Chen--Stein method.
+\emph{Statistical Science} \textbf{5} (1990), 403--424.
+\recorddoi{10.1214/ss/1177012015}.
+
+\bibitem{CillerueloGaraev2011}
+J. Cilleruelo and M. Z. Garaev.
+Concentration of points on two and three dimensional modular hyperbolas and applications.
+\emph{Geometric and Functional Analysis} \textbf{21} (2011), 892--904.
+\recorddoi{10.1007/s00039-011-0127-6}.
+\href{https://arxiv.org/abs/1007.1526v2}{Author version, Lemma 4}.
+
+\bibitem{ErdosIvicPomerance1986}
+P. Erd\H{o}s, A. Ivi\'c and C. Pomerance.
+\href{https://math.dartmouth.edu/~carlp/PDF/54.pdf}{On sums involving reciprocals of the largest prime factor of an integer}.
+\emph{Glasnik Matemati\v{c}ki}, Series III, \textbf{21 (41)} (1986), 283--300.
+
+\bibitem{GordonSchillingWaterman1986}
+L. Gordon, M. F. Schilling and M. S. Waterman.
+An extreme value theory for long head runs.
+\emph{Probability Theory and Related Fields} \textbf{72} (1986), 279--287.
+\recorddoi{10.1007/BF00699107}.
+
+\bibitem{Inouye2017}
+D. I. Inouye, E. Yang, G. I. Allen and P. Ravikumar.
+A review of multivariate distributions for count data derived from the Poisson distribution.
+\emph{WIREs Computational Statistics} \textbf{9} (2017), e1398.
+\recorddoi{10.1002/wics.1398}.
+\href{https://pmc.ncbi.nlm.nih.gov/articles/PMC5624559/}{Open manuscript}.
+
+\bibitem{KempKemp1965}
+C. D. Kemp and A. W. Kemp.
+Some properties of the \enquote{Hermite} distribution.
+\emph{Biometrika} \textbf{52} (1965), 381--394.
+\recorddoi{10.1093/biomet/52.3-4.381}.
+
+\bibitem{LastPenrosePoissonProcess}
+G. Last and M. Penrose.
+\emph{Lectures on the Poisson Process}.
+Institute of Mathematical Statistics Textbooks 7, Cambridge University Press, 2017.
+\recorddoi{10.1017/9781316104477}.
+\href{https://stoch.math.kit.edu/img/Last/lastpenrose2017.pdf}{Author version, 21 August 2017}.
+
+\bibitem{LeCam1960}
+L. Le Cam.
+An approximation theorem for the Poisson binomial distribution.
+\emph{Pacific Journal of Mathematics} \textbf{10} (1960), 1181--1197.
+\recorddoi{10.2140/pjm.1960.10.1181}.
+
+\bibitem{Novak2019}
+S. Y. Novak.
+Poisson approximation. \emph{Probability Surveys} \textbf{16} (2019), 228--276.
+\recorddoi{10.1214/18-PS318}.
+\href{https://arxiv.org/abs/1901.01847v2}{Author version, \S2.1}.
+
+\bibitem{PoulyLongRuns}
+B. Pouly.
+\emph{Long runs and rare patterns of a random completely multiplicative function}.
+Version 3, with technical companion. Zenodo, 2026.
+\recorddoi{10.5281/zenodo.22872154}.
+
+\bibitem{PoulyMovingPrimeEnvironments}
+B. Pouly.
+\emph{Moving prime environments and arithmetic cluster limits}.
+Version 1. Zenodo, 2026.
+\recorddoi{10.5281/zenodo.22878806}.
+
+\bibitem{PoulyArithmeticClusters}
+B. Pouly.
+\emph{Poisson laws and arithmetic clusters for rare multiplicative patterns}.
+Version 1.1. Zenodo, 2026.
+\recorddoi{10.5281/zenodo.22877400}.
+
+\bibitem{PoulyLatticePoissonFlows}
+B. Pouly.
+\emph{Records, scale flows, and Gaussian limits from lattice Poisson fields}.
+Version 2.1, with technical companion. Zenodo, 2026.
+\recorddoi{10.5281/zenodo.22876520}.
+
+\bibitem{Roos2017}
+B. Roos.
+Refined total variation bounds in the multivariate and compound Poisson approximation.
+\emph{ALEA, Latin American Journal of Probability and Mathematical Statistics} \textbf{14} (2017).
+\recorddoi{10.30757/ALEA.v14-19}.
+\href{https://arxiv.org/abs/1509.04167v2}{Author version, \S1.4.2}.
+
+\end{thebibliography}
+\endgroup
+
+\end{document}

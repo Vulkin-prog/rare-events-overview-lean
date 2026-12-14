@@ -1,0 +1,15 @@
+{
+  "exact_checks": {
+    "parameter_triples": 2048,
+    "at_equality": 248,
+    "saturated_activation": 136,
+    "circle_tables": 8192
+  },
+  "outside_range": {
+    "k": 1,
+    "a": "3/5",
+    "c": "3/5",
+    "circular_overlap": "1/5",
+    "unwrapped_prediction": "0"
+  }
+}
