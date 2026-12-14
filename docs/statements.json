@@ -1,0 +1,50 @@
+[
+  {
+    "env": "proposition",
+    "source": "article_chapeau_v1_2_sources/article_chapeau_v1_2_en.tex",
+    "start": 210,
+    "end": 217,
+    "labels": [
+      "prop:toy",
+      "eq:toy-tv"
+    ],
+    "caption": "Same-grid comparison",
+    "refs": [],
+    "pdf": "article_chapeau_v1_2_en.pdf",
+    "page": 4,
+    "number": "Proposition 2.1",
+    "sha256": "69a82693b143bbb182aa058ea1257436d24f6528e5c6ff710e9918b027368685"
+  },
+  {
+    "env": "corpusresult",
+    "source": "article_chapeau_v1_2_sources/article_chapeau_v1_2_en.tex",
+    "start": 354,
+    "end": 361,
+    "labels": [
+      "eq:critical"
+    ],
+    "caption": "\\emph{Long runs}, Theorem 1.1",
+    "refs": [
+      "eq:model"
+    ],
+    "pdf": "article_chapeau_v1_2_en.pdf",
+    "page": 8,
+    "number": "Result from the corpus",
+    "sha256": "29f1b58660524460c61bead38e625422a4e23c5a10f71cc8c920a87ebc0e5f00"
+  },
+  {
+    "env": "corpusresult",
+    "source": "article_chapeau_v1_2_sources/article_chapeau_v1_2_en.tex",
+    "start": 387,
+    "end": 404,
+    "labels": [
+      "eq:corrected-intensity"
+    ],
+    "caption": "\\emph{Arithmetic clusters}, Theorem 3.1",
+    "refs": [],
+    "pdf": "article_chapeau_v1_2_en.pdf",
+    "page": 9,
+    "number": "Result from the corpus",
+    "sha256": "4343ccd32137684030d40b55902b05f3fa87f864f26057962522cdafc71d920f"
+  }
+]

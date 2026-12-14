@@ -1,0 +1,25 @@
+{
+  "id": 22880994,
+  "title": "Rare events in multiplicative sequences: Poisson laws, clusters, and observation",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.22880994",
+  "conceptdoi": "10.5281/zenodo.22880993",
+  "publication_date": "2026-09-21",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "article_chapeau_v1_2_sources.zip",
+      "url": "https://zenodo.org/api/records/22880994/files/article_chapeau_v1_2_sources.zip/content",
+      "size": 42903,
+      "checksum": "md5:58918d338901a4db95e1cc3d973d7637",
+      "sha256": "f0d7907cf03af2b73a16e59441dd9b2caeaae20686e2ee17d94999185c0300a6"
+    },
+    {
+      "filename": "article_chapeau_v1_2_en.pdf",
+      "url": "https://zenodo.org/api/records/22880994/files/article_chapeau_v1_2_en.pdf/content",
+      "size": 451577,
+      "checksum": "md5:35d166237e232bf56e30fba30d9285db",
+      "sha256": "00a5ea8eecfd95dd77d07894407751b3146295257acf0372564bf436cdf89c4f"
+    }
+  ]
+}
