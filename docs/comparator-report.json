@@ -8,20 +8,20 @@
    {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
    "lean4lean":
    {"output":
-    {"proc": {"stdout": "checked 46313 declarations\n", "stderr": ""}},
+    {"proc": {"stdout": "checked 46320 declarations\n", "stderr": ""}},
     "judgement": "success"},
    "con-ron":
    {"output":
     {"proc":
-     {"stdout": "con-ron: accepted 46316 declarations (--verified)\n",
+     {"stdout": "con-ron: accepted 46323 declarations (--verified)\n",
       "stderr": ""}},
     "judgement": "success"},
    "con-leche":
    {"output":
     {"proc":
-     {"stdout": "con-leche: accepted 46316 declarations (--verified)\n",
+     {"stdout": "con-leche: accepted 46323 declarations (--verified)\n",
       "stderr":
-      "con-leche: stats: phases: parse 0.7s (index 0.0s), check 7.0s\ncon-leche: stats: check pool: 7.029s wall, 5 workers, 46316 records, busy 34.984s (99.5%); tail 0.047s after the last start, 5 busy then, 0.125s worker-time in it (53.1%)\ncon-leche: stats: peak RSS 0.46 GiB\n"}},
+      "con-leche: stats: phases: parse 4.1s (index 0.0s), check 15.2s\ncon-leche: stats: check pool: 15.297s wall, 5 workers, 46323 records, busy 76.013s (99.3%); tail 0.104s after the last start, 5 busy then, 0.235s worker-time in it (45.2%)\ncon-leche: stats: peak RSS 0.41 GiB\n"}},
     "judgement": "success"},
    "Lean paranoid":
    {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
@@ -60,14 +60,14 @@
   {"output":
    {"proc":
     {"stdout":
-     "✔ [6502/6545] Built RareEventsOverview.Forcing (1.4s)\n✔ [6509/6649] Built RareEventsOverview.Model (1.9s)\n✔ [6511/6649] Built RareEventsOverview.Density (1.8s)\n✔ [6613/6901] Built RareEventsOverview.Affine (1.9s)\n✔ [7966/8009] Built RareEventsOverview.Examples (1.6s)\n✔ [7969/8015] Built RareEventsOverview.Variation (1.9s)\n✔ [7974/8022] Built RareEventsOverview.Angles (2.4s)\n✔ [7976/8022] Built RareEventsOverview.Cores (1.2s)\n✔ [7978/8022] Built RareEventsOverview.Clocks (3.0s)\n✔ [7980/8022] Built RareEventsOverview.Channels (2.6s)\n✔ [7981/8022] Built RareEventsOverview.Contraction (2.1s)\n✔ [7984/8022] Built RareEventsOverview.PrimeIntensity (2.9s)\n✔ [7986/8022] Built RareEventsOverview.Starts (1.5s)\n✔ [7988/8022] Built RareEventsOverview.OverlapSeries (2.5s)\n✔ [7990/8022] Built RareEventsOverview.Table (3.5s)\n✔ [7992/8022] Built RareEventsOverview.Shells (3.9s)\n✔ [7994/8022] Built RareEventsOverview.Cells (2.1s)\n✔ [7996/8022] Built RareEventsOverview.ClockLimits (1.8s)\n✔ [7998/8022] Built RareEventsOverview.Grid (1.8s)\n✔ [8000/8022] Built RareEventsOverview.Budget (2.0s)\n✔ [8002/8022] Built RareEventsOverview.Aggregate (1.3s)\n✔ [8004/8022] Built RareEventsOverview.Laws (1.5s)\n✔ [8006/8022] Built RareEventsOverview.Voids (1.1s)\n✔ [8008/8022] Built RareEventsOverview.PoissonStability (1.3s)\n✔ [8010/8022] Built RareEventsOverview.SourceMoments (1.0s)\n✔ [8012/8022] Built RareEventsOverview.PoissonMoments (1.6s)\n✔ [8014/8022] Built RareEventsOverview.Arrivals (1.7s)\n✔ [8016/8022] Built RareEventsOverview.Bands (2.3s)\n✔ [8018/8022] Built RareEventsOverview (830ms)\n✔ [8020/8022] Built Solution (1.5s)\nBuild completed successfully (8022 jobs).\n",
+     "✔ [6455/6483] Built RareEventsOverview.Model (2.6s)\n✔ [6459/6483] Built RareEventsOverview.Angles (4.0s)\n✔ [6460/6485] Built RareEventsOverview.Variation (3.5s)\n✔ [6463/6487] Built RareEventsOverview.Table (5.3s)\n✔ [6467/6487] Built RareEventsOverview.Cells (9.0s)\n✔ [6471/6499] Built RareEventsOverview.Grid (4.9s)\n✔ [6473/6505] Built RareEventsOverview.Aggregate (4.6s)\n✔ [6479/6515] Built RareEventsOverview.Laws (1.0s)\n✔ [6487/6515] Built RareEventsOverview.Voids (1.8s)\n✔ [6493/6529] Built RareEventsOverview.SourceMoments (3.0s)\n✔ [6500/6535] Built RareEventsOverview.PoissonMoments (2.3s)\n✔ [6508/6545] Built RareEventsOverview.Arrivals (2.3s)\n✔ [6515/6561] Built RareEventsOverview.Bands (3.5s)\n✔ [6535/6561] Built RareEventsOverview.Forcing (1.0s)\n✔ [6540/6571] Built RareEventsOverview.Affine (1.7s)\n✔ [6549/6573] Built RareEventsOverview.Density (2.0s)\n✔ [6573/6601] Built RareEventsOverview.Examples (1.5s)\n✔ [6591/6639] Built RareEventsOverview.Contraction (1.2s)\n✔ [8013/8043] Built RareEventsOverview.Clocks (2.0s)\n✔ [8017/8049] Built RareEventsOverview.Cores (1.1s)\n✔ [8020/8049] Built RareEventsOverview.Shells (4.1s)\n✔ [8023/8056] Built RareEventsOverview.Channels (1.8s)\n✔ [8027/8056] Built RareEventsOverview.Starts (1.6s)\n✔ [8029/8056] Built RareEventsOverview.ClockLimits (3.3s)\n✔ [8032/8056] Built RareEventsOverview.OverlapSeries (1.6s)\n✔ [8046/8056] Built RareEventsOverview.Budget (3.3s)\n✔ [8048/8056] Built RareEventsOverview.PrimeIntensity (2.6s)\n✔ [8050/8056] Built RareEventsOverview.PoissonStability (1.7s)\n✔ [8052/8056] Built RareEventsOverview (1.3s)\n✔ [8054/8056] Built Solution (1.8s)\nBuild completed successfully (8056 jobs).\n",
      "stderr": ""}},
    "judgement": "success"},
   "build_challenge":
   {"output":
    {"proc":
     {"stdout":
-     "⚠ [6391/6393] Built Challenge (1.6s)\nwarning: Challenge.lean:167:8: declaration uses `sorry`\nwarning: Challenge.lean:174:8: declaration uses `sorry`\nwarning: Challenge.lean:179:8: declaration uses `sorry`\nwarning: Challenge.lean:183:8: declaration uses `sorry`\nwarning: Challenge.lean:190:8: declaration uses `sorry`\nwarning: Challenge.lean:197:8: declaration uses `sorry`\nwarning: Challenge.lean:203:8: declaration uses `sorry`\nwarning: Challenge.lean:209:8: declaration uses `sorry`\nwarning: Challenge.lean:214:8: declaration uses `sorry`\nwarning: Challenge.lean:218:8: declaration uses `sorry`\nwarning: Challenge.lean:224:8: declaration uses `sorry`\nwarning: Challenge.lean:232:8: declaration uses `sorry`\nwarning: Challenge.lean:237:8: declaration uses `sorry`\nwarning: Challenge.lean:243:8: declaration uses `sorry`\nwarning: Challenge.lean:249:8: declaration uses `sorry`\nwarning: Challenge.lean:254:8: declaration uses `sorry`\nBuild completed successfully (6393 jobs).\n",
+     "⚠ [6419/6421] Built Challenge (4.4s)\nwarning: Challenge.lean:167:8: declaration uses `sorry`\nwarning: Challenge.lean:174:8: declaration uses `sorry`\nwarning: Challenge.lean:179:8: declaration uses `sorry`\nwarning: Challenge.lean:183:8: declaration uses `sorry`\nwarning: Challenge.lean:190:8: declaration uses `sorry`\nwarning: Challenge.lean:197:8: declaration uses `sorry`\nwarning: Challenge.lean:203:8: declaration uses `sorry`\nwarning: Challenge.lean:209:8: declaration uses `sorry`\nwarning: Challenge.lean:214:8: declaration uses `sorry`\nwarning: Challenge.lean:218:8: declaration uses `sorry`\nwarning: Challenge.lean:224:8: declaration uses `sorry`\nwarning: Challenge.lean:232:8: declaration uses `sorry`\nwarning: Challenge.lean:237:8: declaration uses `sorry`\nwarning: Challenge.lean:243:8: declaration uses `sorry`\nwarning: Challenge.lean:249:8: declaration uses `sorry`\nwarning: Challenge.lean:254:8: declaration uses `sorry`\nBuild completed successfully (6421 jobs).\n",
      "stderr": ""}},
    "judgement": "success"}},
  "judgement": "accepted"}

@@ -1,8 +1,8 @@
 {
-  "lean": "v4.37.0-rc2",
-  "mathlib": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
+  "lean": "v4.37.0",
+  "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
   "local_comparator": "lake comparator --paranoid --json",
-  "palomar_submission_scripts": "https://github.com/PalomarRegistry/PalomarSubmission/tree/e54accd4d2753bddebc7a485cad6f6ca73ec6df5/scripts",
+  "palomar_submission_scripts": "https://github.com/PalomarRegistry/PalomarSubmission/tree/371b10270cd842146ac1d535cfa756092da526ff/scripts",
   "local_only": [
     "load_formalization_metadata",
     "load_comparator_config",
@@ -58,9 +58,9 @@
     "RareEventsOverview.lean": "3d886e14984363dd7b03f3f8094cde963f521e81a85bd8f981ce54453a27d636",
     "Solution.lean": "2406f34b00f7197bea3be02c838fa4756c0f760af32cbd3e9307545fa42ae429",
     "comparator.json": "50e4e2ade71e73d7be2f0389c6ffffaeb9b5eb6651e7338ed46138760af09b6d",
-    "formalization.yaml": "3c385c663e44f7736d3829ef69df79a1cc2b478199bc0f27a626b0356fc47bc8",
-    "lake-manifest.json": "c5eeec150a5e68aa58c7ad66ab878fef79504aefde249076d79e22ec6b722b6b",
-    "lakefile.toml": "ac9ce423e472c16538762856489cfeee0125ef1fb3384e823a48f880af17d543",
-    "lean-toolchain": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24"
+    "formalization.yaml": "70ca9d0c7a47a7f510afc88eaf9de28431ea479ff043f53cc3e26ad95ce3af5b",
+    "lake-manifest.json": "99153f400ed8203df8ae7ce1b0c3dc68646c5c7f4224e2df11a7969b81db534a",
+    "lakefile.toml": "d6488e6dfa8a7dc321718facc37277c007dd40e12add7ad067634e90180f7362",
+    "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"
   }
 }

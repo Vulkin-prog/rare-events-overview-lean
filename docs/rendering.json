@@ -1,9 +1,54 @@
 {
-  "tool": "https://github.com/PalomarRegistry/verso/tree/822fb5789080d95bd20302e90cea438d1c2af396",
+  "tool": "https://github.com/PalomarRegistry/verso/tree/df1f1b371ac1dddb9f817ac91e54f4745ab6e0df",
   "statement_sha256": "069495c4191b0cf4701084a83bc556a1a37283c7561cecf4facca9dc9c959458",
-  "scope": "Local literate and HTML build using Palomar’s merged manifest and trusted Lakefile. Checks presence of all selected theorem names and raw file sizes. The server rendering, sanitization and notation audit remain independent.",
+  "scope": "Local check of the Challenge with the merged Verso toolchain, Palomar’s core notation audit, metadata reader and bundle sanitizer. Independent of any registry run.",
   "statements_found": 16,
-  "file_count": 146,
-  "largest_bytes": 515066,
-  "maximum_per_file": 8388608
+  "checks_commit": "371b10270cd842146ac1d535cfa756092da526ff",
+  "statement_names": [
+    "RareEventsOverview.Results.source_table",
+    "RareEventsOverview.Results.observed_joint_law",
+    "RareEventsOverview.Results.one_distance",
+    "RareEventsOverview.Results.joint_readout",
+    "RareEventsOverview.Results.grid_comparison",
+    "RareEventsOverview.Results.counts_comparison",
+    "RareEventsOverview.Results.count_convergence",
+    "RareEventsOverview.Results.marginal_laws",
+    "RareEventsOverview.Results.hermite_law",
+    "RareEventsOverview.Results.independent_bound",
+    "RareEventsOverview.Results.target_occupancy",
+    "RareEventsOverview.Results.source_void",
+    "RareEventsOverview.Results.reference_convergence",
+    "RareEventsOverview.Results.wrong_reference",
+    "RareEventsOverview.Results.moved_source_distance",
+    "RareEventsOverview.Results.moved_target_distance"
+  ],
+  "core_notation_bytes": [
+    863,
+    406,
+    297,
+    753,
+    770,
+    553,
+    536,
+    375,
+    275,
+    475,
+    867,
+    379,
+    411,
+    496,
+    407,
+    294
+  ],
+  "formalization_sha256": "70ca9d0c7a47a7f510afc88eaf9de28431ea479ff043f53cc3e26ad95ce3af5b",
+  "raw": {
+    "file_count": 146,
+    "total_bytes": 2388122,
+    "largest_bytes": 540701
+  },
+  "sanitized": {
+    "file_count": 76,
+    "total_bytes": 1770622,
+    "largest_bytes": 518015
+  }
 }

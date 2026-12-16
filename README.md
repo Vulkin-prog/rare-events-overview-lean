@@ -1,5 +1,7 @@
 # Rare events in multiplicative sequences
 
+[Lean 4.37.0](lean-toolchain) · [Mathlib `b19a33db3379`](lake-manifest.json) · [Local comparison](docs/comparator-report.json) · [Statement rendering](docs/rendering.json)
+
 Brice Pouly’s [exposition on Zenodo](https://doi.org/10.5281/zenodo.22880994) asks how two disjoint windows can each have a Poisson limit of mean one while their joint void probability tends to $e^{-3/2}$. The [circle experiment](RareEventsOverview/Model.lean) tracks the shared input from which the two hits arise.
 
 [Revised article](paper/rare_events_en.pdf) · [LaTeX source](paper/rare_events_en.tex) · [Critical review](docs/counter-review.md) · [Changes](docs/findings.md) · [Literature](docs/bibliography.md)
@@ -16,7 +18,7 @@ It holds for $k\ge a+|c|$ with $a>0$. Moving the second band preserves the famil
 
 ## Replay
 
-Use [Lean v4.37.0-rc2](lean-toolchain), the pinned [Lake manifest](lake-manifest.json) and Python 3.11 or newer. The comparator runs on Linux with its required sandbox and checker binaries.
+Use [Lean v4.37.0](lean-toolchain), the pinned [Lake manifest](lake-manifest.json) and Python 3.11 or newer. The comparator runs on Linux with its required sandbox and checker binaries.
 
 ```sh
 lake exe cache get
@@ -46,4 +48,4 @@ cd paper
 latexmk -pdf -interaction=nonstopmode -halt-on-error rare_events_en.tex
 ```
 
-The [PDF audit](docs/pdf-audit.json) records the files checked. The proof commit linked by the PDF predates the manuscript commit and fixes the Lean sources without a circular reference.
+The [PDF audit](docs/pdf-audit.json) records the files checked. The proof commit linked by the PDF predates the manuscript commit and fixes the Lean sources without a circular reference. The manuscript describes the release candidate used at that commit. The checks in this repository have been repeated on the stable release.
